@@ -1,0 +1,38 @@
+{
+  "fill": {
+    "automatic-gradient": "extended-srgb:0.00000,0.00000,0.00000,1.00000"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "name": "Artwork",
+          "image-name-specializations": [
+            {
+              "value": "Artwork.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Night.png"
+            }
+          ],
+          "position": {
+            "scale": 1.04,
+            "translation-in-points": [
+              0,
+              8
+            ]
+          }
+        }
+      ],
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": false
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

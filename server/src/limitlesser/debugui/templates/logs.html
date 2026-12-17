@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Logs{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>server.log</h1>
+  <form hx-get="/debug/partial/logs" hx-target="#logbox" hx-swap="innerHTML">
+    <input name="grep" placeholder="filter…" value="{{ grep }}">
+    <input name="lines" value="{{ lines }}" size="5">
+    <button type="submit">apply</button>
+  </form>
+  <div id="logbox" hx-get="/debug/partial/logs?lines={{ lines }}&grep={{ grep }}" hx-trigger="every 2s" hx-swap="innerHTML">
+    <pre>{{ content }}</pre>
+  </div>
+</div>
+{% endblock %}

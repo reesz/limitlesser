@@ -1,0 +1,156 @@
+name: Limitlesser
+options:
+  bundleIdPrefix: org.example
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+packages:
+  LimitlesserIcons:
+    path: ../Packages/LimitlesserIcons
+  PendantRecovery:
+    path: ../Packages/PendantRecovery
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    INFOPLIST_KEY_CFBundleVersion: "1"
+  configs:
+    Debug:
+      APNS_ENVIRONMENT: sandbox
+      APS_ENVIRONMENT: development
+    Release:
+      APNS_ENVIRONMENT: production
+      APS_ENVIRONMENT: production
+targets:
+  Limitlesser:
+    type: application
+    platform: iOS
+    sources:
+      - Limitlesser
+      - Shared
+      - path: ../design/macos-icons/threads/Spool.icon
+        type: file
+        buildPhase: resources
+      - path: ../design/macos-icons/threads/Cadence.icon
+        type: file
+        buildPhase: resources
+      - path: ../design/macos-icons/threads/Exchange.icon
+        type: file
+        buildPhase: resources
+      - path: ../design/macos-icons/threads/Spark.icon
+        type: file
+        buildPhase: resources
+      - path: ../design/macos-icons/threads/Muse.icon
+        type: file
+        buildPhase: resources
+      - path: ../design/macos-icons/resonance/Lucid.icon
+        type: file
+        buildPhase: resources
+      - path: ../design/macos-icons/resonance/Tide.icon
+        type: file
+        buildPhase: resources
+    dependencies:
+      - package: LimitlesserIcons
+      - target: LimitlesserWidgets
+        embed: true
+      - package: PendantRecovery
+        product: PendantProtocol
+      - package: PendantRecovery
+        product: PendantCapture
+      - package: PendantRecovery
+        product: PendantBLE
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.limitlesser
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: Spool
+        ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES: "Cadence Exchange Spark Muse Lucid Tide"
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_KEY_CFBundleDisplayName: Limitlesser
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Limitlesser records the conversations you start and transcribes them on your own devices."
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Limitlesser connects to your Pendant to import recordings without deleting them from the device."
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "Live transcription runs fully on-device while you record."
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Limitlesser connects to the pipeline server on your Mac over your local network."
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        # iPhone keeps upside-down portrait off; iPad must list all four or App
+        # Store validation rejects the bundle (iPad multitasking requirement).
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UIBackgroundModes: "audio bluetooth-central"
+        SWIFT_EMIT_LOC_STRINGS: true
+    entitlements:
+      path: Limitlesser/Limitlesser.entitlements
+      properties:
+        aps-environment: $(APS_ENVIRONMENT)
+    info:
+      path: Limitlesser/Info.plist
+      properties:
+        UIBackgroundModes: [audio, bluetooth-central]
+        NSBluetoothAlwaysUsageDescription: "Limitlesser connects to your Pendant to import recordings without deleting them from the device."
+        NSBonjourServices: [_limitlesser._tcp]
+        NSSupportsLiveActivities: true
+        APNSEnvironment: $(APNS_ENVIRONMENT)
+        ITSAppUsesNonExemptEncryption: false
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+          # NSAllowsLocalNetworking overrides NSAllowsArbitraryLoads on iOS.
+          # Tailscale MagicDNS hostnames need their own plain-HTTP exception.
+          NSExceptionDomains:
+            ts.net:
+              NSIncludesSubdomains: true
+              NSExceptionAllowsInsecureHTTPLoads: true
+  LimitlesserWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - LimitlesserWidgets
+      - path: Shared
+        excludes:
+          - AppLanguage.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.limitlesser.widgets
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_KEY_CFBundleDisplayName: Limitlesser
+        SWIFT_EMIT_LOC_STRINGS: true
+    info:
+      path: LimitlesserWidgets/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+
+  LimitlesserTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - LimitlesserTests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+    dependencies:
+      - target: Limitlesser
+      - package: PendantRecovery
+        product: PendantProtocol
+      - package: PendantRecovery
+        product: PendantCapture
+      - package: PendantRecovery
+        product: PendantBLE
+schemes:
+  Limitlesser:
+    build:
+      targets:
+        Limitlesser: all
+        LimitlesserWidgets: all
+        LimitlesserTests: [test]
+    test:
+      # The suite asserts English catalog strings (see
+      # testPresentationSuiteUsesEnglishAutoupdatingLocale) — pin the test
+      # process language so results don't depend on the host machine's.
+      language: en
+      targets:
+        - LimitlesserTests

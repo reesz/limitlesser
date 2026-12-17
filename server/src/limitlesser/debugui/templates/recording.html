@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}{{ rec.id }}{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>{{ rec.title }} <span class="muted" style="font-weight:400">{{ rec.id }}</span></h1>
+  <table>
+    <tr><th>created</th><td>{{ rec.created_at }}</td><th>status</th><td>{{ rec.status }}</td></tr>
+    <tr><th>duration</th><td>{{ "%.1f s"|format(rec.duration_s) if rec.duration_s else "—" }}</td>
+        <th>live engine</th><td>{{ rec.live_engine }} ({{ rec.language_hint or "?" }})</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h2>Stages</h2>
+  <table>
+    <tr><th>stage</th><th>state</th><th>eta</th><th>detail</th><th>rerun</th></tr>
+    {% for s in stages %}
+    <tr>
+      <td>{{ s.stage }}</td>
+      <td><span class="pill {{ s.state }}">{{ s.state }}</span></td>
+      <td class="ts">{{ "~%.0f s"|format(s.eta_s) if s.eta_s else "" }}</td>
+      <td class="muted">{{ s.blocked_reason or s.error or "" }}</td>
+      <td>
+        <form style="display:inline" hx-post="/debug/recordings/{{ rec.id }}/rerun/{{ s.stage }}" hx-swap="none">
+          <input name="model" placeholder="model override (optional)" size="26">
+          <button type="submit">rerun</button>
+        </form>
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="card">
+  <h2>Views</h2>
+  <p>
+    <a href="/debug/recordings/{{ rec.id }}/timeline">transcript &amp; chapters</a>
+    · <a href="/debug/recordings/{{ rec.id }}/tree">conversation tree</a>
+  </p>
+</div>
+
+<div class="card">
+  <h2>Artifacts</h2>
+  <table>
+    <tr><th>file</th><th>size</th><th></th></tr>
+    {% for a in artifacts %}
+    <tr>
+      <td><a href="/debug/recordings/{{ rec.id }}/artifact/{{ a.rel }}">{{ a.rel }}</a></td>
+      <td class="ts">{{ a.size }}</td>
+      <td><a class="btn" href="/debug/recordings/{{ rec.id }}/artifact/{{ a.rel }}?raw=1">raw</a></td>
+    </tr>
+    {% else %}
+    <tr><td colspan="3" class="muted">no artifacts yet</td></tr>
+    {% endfor %}
+  </table>
+  <p>
+    Compare variants:
+    {% for stage in ("live", "polish", "final", "summary_preliminary", "summary_final") %}
+      <a href="/debug/recordings/{{ rec.id }}/compare?stage={{ stage }}">{{ stage }}</a>{% if not loop.last %} · {% endif %}
+    {% endfor %}
+  </p>
+</div>
+{% endblock %}

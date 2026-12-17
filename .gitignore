@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Large local data (never commit)
+server/tests/fixtures/full/
+
+# Xcode / iOS
+ios/build/
+*.xcresult
+ios/DerivedData/
+xcuserdata/
+
+# SwiftPM
+.build/
+
+# Canonical recording library (lives next to server/, never committed)
+data/
+
+# fastlane
+ios/fastlane/.env
+ios/fastlane/report.xml
+ios/fastlane/README.md
+ios/fastlane/test_output/
+*.p8
+ios/fastlane/.env.*
+!ios/fastlane/.env.default
+ios/fastlane/private_keys/
+ios/fastlane/*.json
+.superpowers/
+.worktrees/
+
+# Keep credentials, recordings and machine-specific state local.
+.env
+.env.*
+!ios/fastlane/.env.default
+*.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.der
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.opus
+*.ogg
+*.caf
+*.aac
+*.mp4
+*.mov
+*.npy
+*.npz
+*.pendantcapture/
+*.store*
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.trace
+*.xcarchive/
+*.ipa
+*.app/
+*.dSYM/
+*.zip
+*.har
+docs/superpowers/

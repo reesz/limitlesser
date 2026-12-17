@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}{{ rec.title }} · Timeline{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>{{ rec.title }} <span class="muted" style="font-weight:400">{{ rec.id }}</span></h1>
+  <p class="muted">
+    {{ rec.created_at }} · {{ "%.0f s"|format(rec.duration_s) if rec.duration_s else "—" }}
+    · <a href="/debug/recordings/{{ rec.id }}">stages &amp; artifacts</a>
+  </p>
+  {% if overview and overview.text %}<p>{{ overview.text }}</p>{% endif %}
+</div>
+
+<div class="card">
+  <h2>Chapters</h2>
+  {% for t in topics %}
+  <h3 style="margin:10px 0 2px">{{ t.title }}</h3>
+  <p class="muted" style="margin:0 0 6px">{{ t.one_liner }}</p>
+  <table>
+    {% for c in t.chapters %}
+    <tr>
+      <td class="ts" style="white-space:nowrap">{{ "%d:%02d"|format(c.t0 // 60, c.t0 % 60) if c.t0 is not none else "" }}</td>
+      <td><strong>{{ c.title }}</strong> — {{ c.summary }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+  <p class="muted">no summary yet</p>
+  {% endfor %}
+</div>
+
+<div class="card">
+  <h2>Transcript</h2>
+  <table>
+    {% for p in paragraphs %}
+    <tr>
+      <td class="ts" style="white-space:nowrap">{{ "%d:%02d"|format(p.t0 // 60, p.t0 % 60) if p.t0 is not none else "" }}</td>
+      <td class="speaker" style="white-space:nowrap">{{ p.speaker }}</td>
+      <td>{{ p.text }}</td>
+    </tr>
+    {% else %}
+    <tr><td class="muted">no transcript yet</td></tr>
+    {% endfor %}
+  </table>
+</div>
+{% endblock %}

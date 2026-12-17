@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>Origin</title>
+  <defs>
+    <linearGradient id="tone0" x1="0.703" y1="0.043" x2="0.297" y2="0.957"><stop offset="0" stop-color="#fff4c2"/><stop offset="0.18" stop-color="#ffc246"/><stop offset="0.46" stop-color="#ff8e04"/><stop offset="0.86" stop-color="#f66300"/><stop offset="1" stop-color="#ffc02e"/></linearGradient>
+    <path id="shape0" fill-rule="evenodd" clip-rule="evenodd" d="M92 101C94 44 110 17 143 17C191 17 225 80 192 80C146 78 117 76 92 101Z"/>
+    <clipPath id="window0"><use xlink:href="#shape0" clip-rule="evenodd"/></clipPath>
+    <linearGradient id="tone1" x1="0.742" y1="0.063" x2="0.258" y2="0.937"><stop offset="0" stop-color="#ffeaa2"/><stop offset="0.18" stop-color="#ffad22"/><stop offset="0.46" stop-color="#ff7200"/><stop offset="0.86" stop-color="#ed3d02"/><stop offset="1" stop-color="#ff9c12"/></linearGradient>
+    <path id="shape1" fill-rule="evenodd" clip-rule="evenodd" d="M83 112C67 80 47 20 112 22C92 39 85 69 83 112Z"/>
+    <clipPath id="window1"><use xlink:href="#shape1" clip-rule="evenodd"/></clipPath>
+    <linearGradient id="tone2" x1="0.780" y1="0.085" x2="0.220" y2="0.915"><stop offset="0" stop-color="#ffeaa2"/><stop offset="0.18" stop-color="#ffad22"/><stop offset="0.46" stop-color="#ff7200"/><stop offset="0.86" stop-color="#ed3d02"/><stop offset="1" stop-color="#ff9c12"/></linearGradient>
+    <path id="shape2" fill-rule="evenodd" clip-rule="evenodd" d="M89 144C60 128 9 73 58 48C56 88 78 116 89 144Z"/>
+    <clipPath id="window2"><use xlink:href="#shape2" clip-rule="evenodd"/></clipPath>
+    <linearGradient id="tone3" x1="0.910" y1="0.213" x2="0.090" y2="0.787"><stop offset="0" stop-color="#ffce62"/><stop offset="0.18" stop-color="#ff8a0f"/><stop offset="0.46" stop-color="#ff5900"/><stop offset="0.86" stop-color="#e52b05"/><stop offset="1" stop-color="#ff7604"/></linearGradient>
+    <path id="shape3" fill-rule="evenodd" clip-rule="evenodd" d="M109 159C43 156 -1 132 28 90C34 120 74 148 109 159Z"/>
+    <clipPath id="window3"><use xlink:href="#shape3" clip-rule="evenodd"/></clipPath>
+    <linearGradient id="tone4" x1="0.354" y1="0.022" x2="0.646" y2="0.978"><stop offset="0" stop-color="#ff8f12"/><stop offset="0.18" stop-color="#fe4501"/><stop offset="0.46" stop-color="#fa1f03"/><stop offset="0.86" stop-color="#c40016"/><stop offset="1" stop-color="#ff2904"/></linearGradient>
+    <path id="shape4" fill-rule="evenodd" clip-rule="evenodd" d="M164 155C162 212 146 239 113 239C65 239 31 176 64 176C110 178 139 180 164 155Z"/>
+    <clipPath id="window4"><use xlink:href="#shape4" clip-rule="evenodd"/></clipPath>
+    <linearGradient id="tone5" x1="0.337" y1="0.027" x2="0.663" y2="0.973"><stop offset="0" stop-color="#ff8f12"/><stop offset="0.18" stop-color="#fe4501"/><stop offset="0.46" stop-color="#fa1f03"/><stop offset="0.86" stop-color="#c40016"/><stop offset="1" stop-color="#ff2904"/></linearGradient>
+    <path id="shape5" fill-rule="evenodd" clip-rule="evenodd" d="M173 144C189 176 209 236 144 234C164 217 171 187 173 144Z"/>
+    <clipPath id="window5"><use xlink:href="#shape5" clip-rule="evenodd"/></clipPath>
+    <linearGradient id="tone6" x1="0.213" y1="0.090" x2="0.787" y2="0.910"><stop offset="0" stop-color="#ffaf36"/><stop offset="0.18" stop-color="#ff6500"/><stop offset="0.46" stop-color="#ff4300"/><stop offset="0.86" stop-color="#d3190e"/><stop offset="1" stop-color="#ff4d00"/></linearGradient>
+    <path id="shape6" fill-rule="evenodd" clip-rule="evenodd" d="M167 112C196 128 247 183 198 208C200 168 178 140 167 112Z"/>
+    <clipPath id="window6"><use xlink:href="#shape6" clip-rule="evenodd"/></clipPath>
+    <linearGradient id="tone7" x1="0.396" y1="0.011" x2="0.604" y2="0.989"><stop offset="0" stop-color="#ffaf36"/><stop offset="0.18" stop-color="#ff6500"/><stop offset="0.46" stop-color="#ff4300"/><stop offset="0.86" stop-color="#d3190e"/><stop offset="1" stop-color="#ff4d00"/></linearGradient>
+    <path id="shape7" fill-rule="evenodd" clip-rule="evenodd" d="M147 97C213 100 257 124 228 166C222 136 182 108 147 97Z"/>
+    <clipPath id="window7"><use xlink:href="#shape7" clip-rule="evenodd"/></clipPath>
+    <radialGradient id="tone8" cx="0.35" cy="0.27" r="0.77"><stop offset="0" stop-color="#fffbc5"/><stop offset="0.18" stop-color="#ffde47"/><stop offset="0.46" stop-color="#ff9300"/><stop offset="0.86" stop-color="#fa4703"/><stop offset="1" stop-color="#dc1602"/></radialGradient>
+    <path id="shape8" fill-rule="evenodd" clip-rule="evenodd" d="M107 128a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z"/>
+    <clipPath id="window8"><use xlink:href="#shape8" clip-rule="evenodd"/></clipPath>
+    <radialGradient id="shine" cx="30%" cy="17%" r="62%"><stop stop-color="#fffadf" stop-opacity=".42"/><stop offset=".37" stop-color="#ffdb4a" stop-opacity=".14"/><stop offset="1" stop-color="#ff9200" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="25%" x2="58%" y1="0%" y2="100%"><stop stop-color="#fffbd6"/><stop offset=".35" stop-color="#ffbe36" stop-opacity=".45"/><stop offset=".65" stop-color="#ff6500" stop-opacity=".45"/><stop offset="1" stop-color="#ffb512"/></linearGradient>
+  </defs>
+  <g id="Fold1" clip-path="url(#window0)">
+    <use xlink:href="#shape0" fill="url(#tone0)"/>
+    <use xlink:href="#shape0" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape0" fill="url(#shine)"/>
+    <use xlink:href="#shape0" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold2" clip-path="url(#window1)">
+    <use xlink:href="#shape1" fill="url(#tone1)"/>
+    <use xlink:href="#shape1" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape1" fill="url(#shine)"/>
+    <use xlink:href="#shape1" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold3" clip-path="url(#window2)">
+    <use xlink:href="#shape2" fill="url(#tone2)"/>
+    <use xlink:href="#shape2" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape2" fill="url(#shine)"/>
+    <use xlink:href="#shape2" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold4" clip-path="url(#window3)">
+    <use xlink:href="#shape3" fill="url(#tone3)"/>
+    <use xlink:href="#shape3" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape3" fill="url(#shine)"/>
+    <use xlink:href="#shape3" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold5" clip-path="url(#window4)">
+    <use xlink:href="#shape4" fill="url(#tone4)"/>
+    <use xlink:href="#shape4" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape4" fill="url(#shine)"/>
+    <use xlink:href="#shape4" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold6" clip-path="url(#window5)">
+    <use xlink:href="#shape5" fill="url(#tone5)"/>
+    <use xlink:href="#shape5" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape5" fill="url(#shine)"/>
+    <use xlink:href="#shape5" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold7" clip-path="url(#window6)">
+    <use xlink:href="#shape6" fill="url(#tone6)"/>
+    <use xlink:href="#shape6" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape6" fill="url(#shine)"/>
+    <use xlink:href="#shape6" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold8" clip-path="url(#window7)">
+    <use xlink:href="#shape7" fill="url(#tone7)"/>
+    <use xlink:href="#shape7" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape7" fill="url(#shine)"/>
+    <use xlink:href="#shape7" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+  <g id="Fold9" clip-path="url(#window8)">
+    <use xlink:href="#shape8" fill="url(#tone8)"/>
+    <use xlink:href="#shape8" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape8" fill="url(#shine)"/>
+    <use xlink:href="#shape8" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+</svg>

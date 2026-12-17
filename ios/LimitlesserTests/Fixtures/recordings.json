@@ -1,0 +1,21 @@
+{
+  "recordings": [
+    {
+      "id": "20260809-145005-feabcd",
+      "title": "Testtitel",
+      "created_at": "2026-08-09T14:50:05",
+      "status": "ready",
+      "duration_s": 2.0,
+      "language_hint": "de",
+      "live_engine": "mac_batch",
+      "jobs_done": 8,
+      "jobs_total": 8,
+      "blocked": false,
+      "failed": false,
+      "speakers": [],
+      "folder_id": null,
+      "folder": null,
+      "folder_icon": null
+    }
+  ]
+}

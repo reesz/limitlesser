@@ -1,0 +1,53 @@
+{
+  "encoders": [
+    {
+      "messageIndex": 0,
+      "requestID": 1,
+      "command": "setCurrentTime",
+      "commandFields": { "message": 7, "milliseconds": 1750000000000 },
+      "hex": "080010001801221032070880b883a1f732f2010408011000"
+    },
+    {
+      "messageIndex": 1,
+      "requestID": 2,
+      "command": "setMode",
+      "commandFields": { "message": 8, "downloadFlash": 0, "liveStream": 1 },
+      "hex": "080110001801220d420408001001f2010408021000"
+    },
+    {
+      "messageIndex": 2,
+      "requestID": 3,
+      "command": "setMode",
+      "commandFields": { "message": 8, "downloadFlash": 1, "liveStream": 0 },
+      "hex": "080210001801220d420408011000f2010408031000"
+    },
+    {
+      "messageIndex": 3,
+      "requestID": 4,
+      "command": "acknowledgeProcessedPages",
+      "commandFields": { "message": 7, "upToIndex": 12345 },
+      "hex": "080310001801220c3a0308b960f2010408041000"
+    },
+    {
+      "messageIndex": 4,
+      "requestID": 5,
+      "command": "getDeviceStatus",
+      "commandFields": { "message": 21 },
+      "hex": "080410001801220aaa0100f2010408051000"
+    },
+    {
+      "messageIndex": 5,
+      "requestID": 6,
+      "command": "setMode",
+      "commandFields": { "message": 8, "downloadFlash": 0, "liveStream": 1 },
+      "hex": "080510001801220d420408001001f2010408061000"
+    },
+    {
+      "messageIndex": 6,
+      "requestID": 7,
+      "command": "setMode",
+      "commandFields": { "message": 8, "downloadFlash": 0, "liveStream": 0 },
+      "hex": "080610001801220d420408001000f2010408071000"
+    }
+  ]
+}

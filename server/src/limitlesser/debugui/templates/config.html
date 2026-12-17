@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Config{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>pipeline.yaml</h1>
+  {% if error %}<p class="err">{{ error }}</p>{% endif %}
+  {% if saved %}<p style="color:var(--ok)">Saved.</p>{% endif %}
+  <form method="post" action="/debug/config">
+    <textarea name="yaml_text">{{ yaml_text }}</textarea>
+    <p><button type="submit">Validate &amp; save</button></p>
+  </form>
+</div>
+{% endblock %}

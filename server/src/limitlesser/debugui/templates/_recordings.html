@@ -1,0 +1,17 @@
+<h2>Recordings</h2>
+<table>
+  <tr><th>id</th><th>title</th><th>owner</th><th>status</th><th>duration</th><th>progress</th><th>engine</th></tr>
+  {% for r in recordings %}
+  <tr>
+    <td><a href="/debug/recordings/{{ r.id }}">{{ r.id }}</a></td>
+    <td>{{ r.title }} <a class="ts" href="/debug/recordings/{{ r.id }}/timeline">timeline</a></td>
+    <td class="muted">{{ r.owner }}</td>
+    <td><span class="pill {{ 'done' if r.status == 'ready' else 'running' if r.status == 'processing' else 'pending' }}">{{ r.status }}</span></td>
+    <td class="ts">{{ "%.0f s"|format(r.duration_s) if r.duration_s else "—" }}</td>
+    <td class="ts">{{ r.jobs_done }}/{{ r.jobs_total }}{% if r.blocked %} <span class="pill blocked">blocked</span>{% endif %}{% if r.failed %} <span class="pill failed">failed</span>{% endif %}</td>
+    <td class="muted">{{ r.live_engine }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="7" class="muted">no recordings yet</td></tr>
+  {% endfor %}
+</table>

@@ -1,0 +1,165 @@
+{
+  "recording": {
+    "id": "20260809-145005-feabcd",
+    "title": "Testtitel",
+    "created_at": "2026-08-09T14:50:05",
+    "status": "ready",
+    "duration_s": 2.0,
+    "language_hint": "de",
+    "live_engine": "mac_batch",
+    "folder_id": null,
+    "folder": null,
+    "folder_icon": null
+  },
+  "stages": [
+    {
+      "stage": "transcode",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    },
+    {
+      "stage": "final_asr",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    },
+    {
+      "stage": "diarize",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    },
+    {
+      "stage": "merge",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    },
+    {
+      "stage": "summarize_final",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    },
+    {
+      "stage": "overview",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    },
+    {
+      "stage": "polish",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    },
+    {
+      "stage": "summarize_prelim",
+      "state": "done",
+      "eta_s": 0.0,
+      "error": null,
+      "blocked_reason": null
+    }
+  ],
+  "summary_kind": "final",
+  "topics": [
+    {
+      "id": "tp-1",
+      "title": "Testthema",
+      "one_liner": "Ein Test",
+      "t0": 0.0,
+      "t1": 1.9,
+      "chapters": [
+        {
+          "id": "ch-1-1",
+          "title": "Edited Title",
+          "summary": "Zusammenfassung",
+          "t0": 0.0,
+          "t1": 1.9,
+          "block_ids": [
+            "ms-0000",
+            "ms-0001"
+          ],
+          "original_title": "Kapitel"
+        }
+      ]
+    }
+  ],
+  "blocks": {
+    "pb-0000": {
+      "id": "pb-0000",
+      "t0": 0.0,
+      "t1": 1.8,
+      "text": "Sauberer Text.",
+      "source_segment_ids": [
+        "ls-0000"
+      ],
+      "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+      "prompt_version": 1
+    }
+  },
+  "live_segments": [
+    {
+      "id": "ls-0000",
+      "t0": 0.0,
+      "t1": 1.8,
+      "text": "hallo welt guten tag",
+      "final": true,
+      "conf": null,
+      "engine": "mac_batch:fake",
+      "ts": "2026-08-09T14:50:05"
+    }
+  ],
+  "merged_segments": [
+    {
+      "id": "ms-0000",
+      "t0": 0.0,
+      "t1": 0.9,
+      "speaker": "SPEAKER_00",
+      "text": "hallo welt"
+    },
+    {
+      "id": "ms-0001",
+      "t0": 1.2,
+      "t1": 1.9,
+      "speaker": "SPEAKER_01",
+      "text": "guten tag"
+    }
+  ],
+  "speakers": [
+    {
+      "recording_id": "20260809-145005-feabcd",
+      "label": "SPEAKER_00",
+      "speaker_id": null,
+      "similarity": null,
+      "duration_s": 1.0,
+      "name": null,
+      "color": null
+    },
+    {
+      "recording_id": "20260809-145005-feabcd",
+      "label": "SPEAKER_01",
+      "speaker_id": null,
+      "similarity": null,
+      "duration_s": 1.5,
+      "name": null,
+      "color": null
+    }
+  ],
+  "overview": {
+    "summary": "Gespr\u00e4ch \u00fcber Kosten und Budgetplanung.",
+    "highlights": [
+      "Budget wurde besprochen",
+      "N\u00e4chste Schritte definiert"
+    ]
+  },
+  "highlights": []
+}

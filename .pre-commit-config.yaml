@@ -1,0 +1,45 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-format
+        name: ruff format (server)
+        entry: bash -c 'cd server && uv run ruff format .'
+        language: system
+        files: ^server/.*\.py$
+        pass_filenames: false
+      - id: ruff-check
+        name: ruff check (server)
+        entry: bash -c 'cd server && uv run ruff check --fix .'
+        language: system
+        files: ^server/.*\.py$
+        pass_filenames: false
+      - id: pytest-smoke
+        name: pytest fast smoke (server)
+        entry: bash -c 'cd server && uv run pytest -m "not slow" -q'
+        language: system
+        files: ^server/
+        pass_filenames: false
+      - id: swiftformat
+        name: swiftformat (ios)
+        entry: bash -c 'swiftformat ios && git diff --quiet -- ios || { echo "swiftformat modified files; restage"; exit 1; }'
+        language: system
+        files: ^ios/.*\.swift$
+        pass_filenames: false
+      - id: swiftlint
+        name: swiftlint strict (ios)
+        entry: bash -c 'cd ios && swiftlint --strict --quiet'
+        language: system
+        files: ^ios/.*\.swift$
+        pass_filenames: false
+      - id: i18n-check
+        name: i18n check (ios)
+        entry: python3 scripts/check-i18n.py
+        language: system
+        files: ^ios/.*\.(swift|xcstrings)$
+        pass_filenames: false
+      - id: docs-check
+        name: documentation check
+        entry: python3 scripts/check-docs.py
+        language: system
+        pass_filenames: false
+        files: ^(docs/.*\.md|README\.md|server/README\.md|scripts/check-docs\.py|server/tests/test_docs\.py)$

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>Tide</title>
+  <defs>
+    <linearGradient id="tone0" x1="0.146" y1="0.146" x2="0.854" y2="0.854"><stop offset="0" stop-color="#ffe061"/><stop offset="0.18" stop-color="#ff9900"/><stop offset="0.46" stop-color="#ff5700"/><stop offset="0.86" stop-color="#ef1407"/><stop offset="1" stop-color="#ff1f05"/></linearGradient>
+    <path id="shape0" fill-rule="evenodd" clip-rule="evenodd" d="M69 96C94 24 129 11 151 23C172 33 177 64 176 91C234 38 264 130 225 193C205 225 175 223 160 198C133 251 98 248 72 197C36 232 0 186 14 139C25 101 49 87 69 96Z M62 115C46 122 28 158 38 185C51 185 59 176 63 170Q58 146 62 115Z M133 57C104 79 74 179 107 204C143 178 158 83 133 57Z M209 102C184 123 172 163 179 189C204 190 227 122 209 102Z"/>
+    <clipPath id="window0"><use xlink:href="#shape0" clip-rule="evenodd"/></clipPath>
+    <radialGradient id="shine" cx="30%" cy="17%" r="62%"><stop stop-color="#fffadf" stop-opacity=".42"/><stop offset=".37" stop-color="#ffdb4a" stop-opacity=".14"/><stop offset="1" stop-color="#ff9200" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="25%" x2="58%" y1="0%" y2="100%"><stop stop-color="#fffbd6"/><stop offset=".35" stop-color="#ffbe36" stop-opacity=".45"/><stop offset=".65" stop-color="#ff6500" stop-opacity=".45"/><stop offset="1" stop-color="#ffb512"/></linearGradient>
+    <linearGradient id="twist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff145" stop-opacity="0"/><stop offset=".22" stop-color="#ffce31" stop-opacity=".16"/><stop offset=".39" stop-color="#ffb400" stop-opacity=".82"/><stop offset=".55" stop-color="#ff6200" stop-opacity=".45"/><stop offset=".72" stop-color="#be2500" stop-opacity=".30"/><stop offset=".83" stop-color="#920801" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g id="Fold1" clip-path="url(#window0)">
+    <use xlink:href="#shape0" fill="url(#tone0)"/>
+    <path d="M32 185C66 176 50 131 69 96C94 24 129 11 151 23C108 67 101 124 90 166Q80 222 33 210Z M75 205C130 235 146 119 176 91C190 76 211 69 227 81C172 93 183 166 160 198C133 251 98 248 72 197Z" fill="url(#twist)"/>
+    <use xlink:href="#shape0" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape0" fill="url(#shine)"/>
+    <use xlink:href="#shape0" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+</svg>

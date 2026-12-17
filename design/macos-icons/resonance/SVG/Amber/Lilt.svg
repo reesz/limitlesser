@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>Lilt</title>
+  <defs>
+    <linearGradient id="tone0" x1="0.146" y1="0.146" x2="0.854" y2="0.854"><stop offset="0" stop-color="#ffe061"/><stop offset="0.18" stop-color="#ff9900"/><stop offset="0.46" stop-color="#ff5700"/><stop offset="0.86" stop-color="#ef1407"/><stop offset="1" stop-color="#ff1f05"/></linearGradient>
+    <path id="shape0" fill-rule="evenodd" clip-rule="evenodd" d="M129 98C144 60 158 35 191 35C219 35 238 58 238 89C238 125 213 155 177 155C158 155 144 147 133 141C118 187 97 220 65 220C35 220 14 194 14 163C14 118 48 81 86 82C99 82 114 87 129 98Z M117 125C108 119 95 114 84 114C60 114 42 139 42 160C42 177 51 185 66 185C88 185 105 156 117 125Z M146 110C157 118 166 122 179 122C198 122 213 104 213 87C213 74 203 66 191 66C172 66 157 85 146 110Z"/>
+    <clipPath id="window0"><use xlink:href="#shape0" clip-rule="evenodd"/></clipPath>
+    <radialGradient id="shine" cx="30%" cy="17%" r="62%"><stop stop-color="#fffadf" stop-opacity=".42"/><stop offset=".37" stop-color="#ffdb4a" stop-opacity=".14"/><stop offset="1" stop-color="#ff9200" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="25%" x2="58%" y1="0%" y2="100%"><stop stop-color="#fffbd6"/><stop offset=".35" stop-color="#ffbe36" stop-opacity=".45"/><stop offset=".65" stop-color="#ff6500" stop-opacity=".45"/><stop offset="1" stop-color="#ffb512"/></linearGradient>
+    <linearGradient id="twist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff145" stop-opacity="0"/><stop offset=".22" stop-color="#ffce31" stop-opacity=".16"/><stop offset=".39" stop-color="#ffb400" stop-opacity=".82"/><stop offset=".55" stop-color="#ff6200" stop-opacity=".45"/><stop offset=".72" stop-color="#be2500" stop-opacity=".30"/><stop offset=".83" stop-color="#920801" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g id="Fold1" clip-path="url(#window0)">
+    <use xlink:href="#shape0" fill="url(#tone0)"/>
+    <path d="M66 185C88 185 105 156 117 125L129 98C144 60 158 35 191 35C219 35 238 58 238 89C225 63 213 63 191 66C172 66 157 85 146 110L133 141C118 187 97 220 65 220C35 220 14 194 14 163Q42 186 66 185Z" fill="url(#twist)"/>
+    <path d="M134.9 102.2C148.6 68.8 162.9 45.9 191 45.9C213.4 45.9 229.3 63.6 229.3 88.3C229.3 117.7 207.8 143.4 177.7 143.4C160.8 143.4 148.6 136.8 137.6 130.2L121.2 115.5M127.4 135.4C113.5 176.2 93.8 207.8 65.3 207.8C40.6 207.8 23.8 188.1 23.8 161.9C23.8 125.3 52.2 92.5 85.3 93.2C97.6 93.2 111.9 98.2 124.8 107.5M134.9 102.2L122.6 130.6 M140.1 105.8C152.4 76.3 167.1 55.2 191 55.2C208.6 55.2 221.8 68.4 221.8 87.7C221.8 111.3 203.3 133.6 178.3 133.6C163.2 133.6 152.4 128.2 141.4 120.8L124.8 107.5M122.6 130.6C109.5 166.8 91.2 197.3 65.7 197.3C45.4 197.3 32.2 182.9 32.2 161.1C32.2 131.7 55.8 102.5 84.7 102.8C96.4 102.8 110.1 107.8 121.2 115.5M127.4 135.4L140.1 105.8" stroke="#fff094" stroke-opacity=".57" stroke-width="1.15" fill="none"/>
+    <use xlink:href="#shape0" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape0" fill="url(#shine)"/>
+    <use xlink:href="#shape0" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+</svg>

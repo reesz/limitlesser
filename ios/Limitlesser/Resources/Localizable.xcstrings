@@ -1,0 +1,7151 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    " — %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " — %@"
+          }
+        }
+      }
+    },
+    "%@\n": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\n"
+          }
+        }
+      }
+    },
+    "%@ payload observed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Nutzdaten beobachtet"
+          }
+        }
+      }
+    },
+    "%@ · %@ across %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@ auf %3$@"
+          }
+        }
+      }
+    },
+    "%@ · %lld diagnostic records across %lld pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %lld Diagnosedatensätze auf %lld Seiten"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$lld diagnostic records across %3$lld pages"
+          }
+        }
+      }
+    },
+    "%@ – %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ – %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ – %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@"
+          }
+        }
+      }
+    },
+    "%@: %@": {
+      "shouldTranslate": false
+    },
+    "%lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "%lld %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
+          }
+        }
+      }
+    },
+    "%lld chapters": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Kapitel"
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chapter"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chapters"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld copied pages": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld kopierte Seite"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld kopierte Seiten"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copied page"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copied pages"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld device diagnostic records": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Gerätediagnose-Eintrag"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Gerätediagnose-Einträge"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld device diagnostic record"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld device diagnostic records"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld diagnostic pages": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Diagnoseseite"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Diagnoseseiten"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld diagnostic page"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld diagnostic pages"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld new · %lld already in Library": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld neu · %lld bereits in der Mediathek"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld new · %2$lld already in Library"
+          }
+        }
+      }
+    },
+    "%lld new · %lld total": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld neu · %lld gesamt"
+          }
+        }
+      }
+    },
+    "%lld new, %lld already in Library": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld neu, %lld bereits in der Mediathek"
+          }
+        }
+      }
+    },
+    "%lld of %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld von %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld steps complete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld von %lld Schritten abgeschlossen"
+          }
+        }
+      }
+    },
+    "%lld pages": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Seite"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Seiten"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld page"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld pages"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld percent": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Prozent"
+          }
+        }
+      }
+    },
+    "%lld percent of estimate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Prozent der Schätzung"
+          }
+        }
+      }
+    },
+    "%lld processing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld in Verarbeitung"
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld processing"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld processing"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld processing failed": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Verarbeitung fehlgeschlagen"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Verarbeitungen fehlgeschlagen"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld processing failed"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld processing failed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld ready": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld fertig"
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld ready"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld ready"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld recognized · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld erkannt · %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld recognized · %2$@"
+          }
+        }
+      }
+    },
+    "%lld recordings": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Aufnahme"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Aufnahmen"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld recording"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld recordings"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld recordings waiting": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Aufnahme wartet"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Aufnahmen warten"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld recording waiting"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld recordings waiting"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld speakers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Sprecher"
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld speaker"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld speakers"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld upload failed": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Upload fehlgeschlagen"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Uploads fehlgeschlagen"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld upload failed"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld uploads failed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld uploading": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld beim Hochladen"
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld uploading"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld uploading"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld visits": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuch"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuche"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld waiting": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld wartend"
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld waiting"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld waiting"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld/%lld": {
+      "shouldTranslate": false
+    },
+    "%llu/%llu completed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%llu/%llu abgeschlossen"
+          }
+        }
+      }
+    },
+    "+%lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
+          }
+        }
+      }
+    },
+    "+%lld more running": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld weitere aktiv"
+          }
+        }
+      }
+    },
+    ", ": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", "
+          }
+        }
+      }
+    },
+    ": ": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ": "
+          }
+        }
+      }
+    },
+    "A Pendant import is already running.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Pendant-Import läuft bereits."
+          }
+        }
+      }
+    },
+    "A different Bluetooth device connected.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein anderes Bluetooth-Gerät hat sich verbunden."
+          }
+        }
+      }
+    },
+    "A different Pendant connected during cleanup.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Während der Bereinigung hat sich ein anderer Pendant verbunden."
+          }
+        }
+      }
+    },
+    "A different Pendant connected. Move the saved Pendant closer and try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein anderes Pendant wurde verbunden. Bringe das gespeicherte Pendant näher heran und versuche es erneut."
+          }
+        }
+      }
+    },
+    "A flash-drain operation was requested through the cleanup-only journal.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über das reine Bereinigungsjournal wurde ein Flash-Löschvorgang angefordert."
+          }
+        }
+      }
+    },
+    "A live report will appear when the next Pendant import starts.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Live-Bericht erscheint, sobald der nächste Pendant-Import startet."
+          }
+        }
+      }
+    },
+    "Account": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto"
+          }
+        }
+      }
+    },
+    "Active": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktiv"
+          }
+        }
+      }
+    },
+    "Adding %lld of %lld…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld von %lld werden hinzugefügt …"
+          }
+        }
+      }
+    },
+    "Adds a share option that downloads the recording's full server artifact bundle as a zip file.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fügt eine Teilen-Option hinzu, die das vollständige Artefaktpaket der Aufnahme als ZIP-Datei lädt."
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
+          }
+        }
+      }
+    },
+    "All recordings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Aufnahmen"
+          }
+        }
+      }
+    },
+    "Allow microphone in Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mikrofon in den Einstellungen erlauben"
+          }
+        }
+      }
+    },
+    "Allowed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlaubt"
+          }
+        }
+      }
+    },
+    "Allow…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlauben …"
+          }
+        }
+      }
+    },
+    "Another Pendant operation is already running.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein anderer Pendant-Vorgang läuft bereits."
+          }
+        }
+      }
+    },
+    "App": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
+          }
+        }
+      }
+    },
+    "App icon": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Symbol"
+          }
+        }
+      }
+    },
+    "App language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Sprache"
+          }
+        }
+      }
+    },
+    "Apple speech model on this device. Works offline.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple-Sprachmodell auf diesem Gerät. Funktioniert offline."
+          }
+        }
+      }
+    },
+    "Assign this snippet to…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Ausschnitt zuordnen …"
+          }
+        }
+      }
+    },
+    "Audio is shared on its own — turn it off to share text content.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio wird separat geteilt – ausschalten, um nur Textinhalte zu teilen."
+          }
+        }
+      }
+    },
+    "Audio only — your Mac transcribes after upload.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur Audio – dein Mac transkribiert nach dem Upload."
+          }
+        }
+      }
+    },
+    "Audio recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audioaufnahme"
+          }
+        }
+      }
+    },
+    "Audio source": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audioquelle"
+          }
+        }
+      }
+    },
+    "Audio source failed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audioquelle fehlgeschlagen."
+          }
+        }
+      }
+    },
+    "Auto-generate from summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch aus Zusammenfassung erstellen"
+          }
+        }
+      }
+    },
+    "Automatic cleanup is ready to free %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die automatische Bereinigung kann %@ freigeben."
+          }
+        }
+      }
+    },
+    "Automatic cleanup will free %@ after upload.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die automatische Bereinigung gibt %@ nach dem Upload frei."
+          }
+        }
+      }
+    },
+    "Automatic cleanup will immediately free %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die automatische Bereinigung gibt %@ sofort frei."
+          }
+        }
+      }
+    },
+    "Automatically free Pendant storage after upload": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Speicher nach dem Upload automatisch freigeben"
+          }
+        }
+      }
+    },
+    "Available after upload": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach dem Upload verfügbar"
+          }
+        }
+      }
+    },
+    "Average BLE throughput": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnittlicher BLE-Durchsatz"
+          }
+        }
+      }
+    },
+    "Average page gap": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnittlicher Seitenabstand"
+          }
+        }
+      }
+    },
+    "Average page write": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnittliches Seitenschreiben"
+          }
+        }
+      }
+    },
+    "BLE transport": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BLE-Übertragung"
+          }
+        }
+      }
+    },
+    "Back 10 seconds": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 Sekunden zurück"
+          }
+        }
+      }
+    },
+    "Battery %lld percent": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batteriestand: %lld Prozent"
+          }
+        }
+      }
+    },
+    "Battery unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batteriestand nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Blocked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockiert"
+          }
+        }
+      }
+    },
+    "Bluetooth access is off for Limitlesser. Allow it in Settings, then try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Bluetooth-Zugriff ist für Limitlesser deaktiviert. Erlaube ihn in den Einstellungen und versuche es erneut."
+          }
+        }
+      }
+    },
+    "Bluetooth is not available on this iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth ist auf diesem iPhone nicht verfügbar."
+          }
+        }
+      }
+    },
+    "Bringing the main takeaways together": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die wichtigsten Erkenntnisse bündeln"
+          }
+        }
+      }
+    },
+    "Building map…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baum wird erstellt …"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
+        }
+      }
+    },
+    "Cancelled": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgebrochen"
+          }
+        }
+      }
+    },
+    "Capture ID": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme-ID"
+          }
+        }
+      }
+    },
+    "Chapter detail": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapiteldetails"
+          }
+        }
+      }
+    },
+    "Chapters": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitel"
+          }
+        }
+      }
+    },
+    "Chapters, summary, title and the conversation map are generated again in the selected language, which is saved for this recording. The transcript itself is unchanged.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitel, Zusammenfassung, Titel und der Gesprächs-Baum werden in der gewählten Sprache neu generiert; die Auswahl wird für diese Aufnahme gespeichert. Das Transkript selbst bleibt unverändert."
+          }
+        }
+      }
+    },
+    "Chapters, summary, title and the conversation map are generated again in the selected language, which is saved for this recording. The transcript itself is unchanged. Stopping keeps whatever each unfinished step had before.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitel, Zusammenfassung, Titel und der Gesprächs-Baum werden in der gewählten Sprache neu generiert; die Auswahl wird für diese Aufnahme gespeichert. Das Transkript selbst bleibt unverändert. Beim Stoppen behält jeder nicht abgeschlossene Schritt seinen vorherigen Inhalt."
+          }
+        }
+      }
+    },
+    "Chapters, summary, title and the conversation map are generated again using your current app settings, including the output language. The transcript itself is unchanged.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitel, Zusammenfassung, Titel und der Gesprächs-Baum werden mit deinen aktuellen App-Einstellungen neu generiert, einschließlich der Ausgabesprache. Das Transkript selbst bleibt unverändert."
+          }
+        }
+      }
+    },
+    "Check": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen"
+          }
+        }
+      }
+    },
+    "Check Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant prüfen"
+          }
+        }
+      }
+    },
+    "Check cleanup status": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereinigungsstatus prüfen"
+          }
+        }
+      }
+    },
+    "Check for new recordings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach neuen Aufnahmen suchen"
+          }
+        }
+      }
+    },
+    "Check if offline": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline prüfen"
+          }
+        }
+      }
+    },
+    "Check the Pendant before trying to free space again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfe das Pendant, bevor du erneut versuchst, Speicher freizugeben."
+          }
+        }
+      }
+    },
+    "Check to identify your Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Identifizieren des Pendants auf „Prüfen“ tippen."
+          }
+        }
+      }
+    },
+    "Checking": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfung"
+          }
+        }
+      }
+    },
+    "Checking Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant wird geprüft"
+          }
+        }
+      }
+    },
+    "Checking Pendant…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant wird geprüft …"
+          }
+        }
+      }
+    },
+    "Checking copied recordings…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierte Aufnahmen werden geprüft …"
+          }
+        }
+      }
+    },
+    "Checking stored recordings…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gespeicherte Aufnahmen werden geprüft …"
+          }
+        }
+      }
+    },
+    "Choose": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auswählen"
+          }
+        }
+      }
+    },
+    "Choose photo…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto auswählen …"
+          }
+        }
+      }
+    },
+    "Clean up live text": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Text bereinigen"
+          }
+        }
+      }
+    },
+    "Clean-up model": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereinigungsmodell"
+          }
+        }
+      }
+    },
+    "Cleaned": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereinigt"
+          }
+        }
+      }
+    },
+    "Cleanup failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereinigung fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Cleanup in progress": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereinigung läuft"
+          }
+        }
+      }
+    },
+    "Cleanup needs confirmation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereinigung muss bestätigt werden"
+          }
+        }
+      }
+    },
+    "Clear Pendant import history?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Importverlauf löschen?"
+          }
+        }
+      }
+    },
+    "Clear history": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verlauf löschen"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schließen"
+          }
+        }
+      }
+    },
+    "Combine speakers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher zusammenführen"
+          }
+        }
+      }
+    },
+    "Complete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgeschlossen"
+          }
+        }
+      }
+    },
+    "Completed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgeschlossen"
+          }
+        }
+      }
+    },
+    "Completed and interrupted imports will appear here.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgeschlossene und unterbrochene Importe werden hier angezeigt."
+          }
+        }
+      }
+    },
+    "Confirm": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestätigen"
+          }
+        }
+      }
+    },
+    "Confirm noise": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja, Störgeräusch"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbunden"
+          }
+        }
+      }
+    },
+    "Connected via fallback server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über Ausweichserver verbunden"
+          }
+        }
+      }
+    },
+    "Connecting": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbinden"
+          }
+        }
+      }
+    },
+    "Connecting topics and ideas": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Themen und Gedanken verbinden"
+          }
+        }
+      }
+    },
+    "Connections": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindungen"
+          }
+        }
+      }
+    },
+    "Content": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inhalt"
+          }
+        }
+      }
+    },
+    "Conversation map": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprächs-Baum"
+          }
+        }
+      }
+    },
+    "Copied %lld recordings to this iPhone": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Aufnahme auf dieses iPhone kopiert"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Aufnahmen auf dieses iPhone kopiert"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Copied %lld recording to this iPhone"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Copied %lld recordings to this iPhone"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Copied pages freed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierte Seiten freigegeben"
+          }
+        }
+      }
+    },
+    "Copied pages remain on Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierte Seiten verbleiben auf dem Pendant"
+          }
+        }
+      }
+    },
+    "Copied pages retained": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierte Seiten beibehalten"
+          }
+        }
+      }
+    },
+    "Copied space freed on Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher für kopierte Seiten auf dem Pendant freigegeben"
+          }
+        }
+      }
+    },
+    "Copy Summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassung kopieren"
+          }
+        }
+      }
+    },
+    "Copy mode": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiermodus"
+          }
+        }
+      }
+    },
+    "Copying %lld of %lld…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld von %lld werden kopiert …"
+          }
+        }
+      }
+    },
+    "Copying stopped to protect the downloaded data. The partial copy was preserved; try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Kopiervorgang wurde zum Schutz der geladenen Daten gestoppt. Die Teilkopie wurde beibehalten; versuche es erneut."
+          }
+        }
+      }
+    },
+    "Corrected recordings upload first. Split rows are removed only afterward.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korrigierte Aufnahmen werden zuerst hochgeladen. Erst danach werden die aufgeteilten Einträge entfernt."
+          }
+        }
+      }
+    },
+    "Correction saved. Rebuild the chapters from the corrected text?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korrektur gespeichert. Kapitel aus dem korrigierten Text neu erstellen?"
+          }
+        }
+      }
+    },
+    "Could not create the Pendant cleanup journal.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Pendant-Bereinigungsjournal konnte nicht erstellt werden."
+          }
+        }
+      }
+    },
+    "Could not finish the recording. Tap Stop to try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Aufnahme konnte nicht abgeschlossen werden. Tippe erneut auf Stopp."
+          }
+        }
+      }
+    },
+    "Could not free copied space on Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher der kopierten Seiten auf dem Pendant konnte nicht freigegeben werden"
+          }
+        }
+      }
+    },
+    "Could not free diagnostic pages on Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseseiten auf dem Pendant konnten nicht freigegeben werden"
+          }
+        }
+      }
+    },
+    "Could not open the paused recording.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die pausierte Aufnahme konnte nicht geöffnet werden."
+          }
+        }
+      }
+    },
+    "Could not reach Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant nicht erreichbar"
+          }
+        }
+      }
+    },
+    "Could not save the paused recording. Try closing it again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die pausierte Aufnahme konnte nicht gespeichert werden. Versuche erneut, sie zu schließen."
+          }
+        }
+      }
+    },
+    "Couldn't load recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme konnte nicht geladen werden"
+          }
+        }
+      }
+    },
+    "Couldn’t Delete Recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme konnte nicht gelöscht werden"
+          }
+        }
+      }
+    },
+    "Couldn’t Retry Processing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitung konnte nicht erneut gestartet werden"
+          }
+        }
+      }
+    },
+    "Couldn’t change app icon": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Symbol konnte nicht geändert werden"
+          }
+        }
+      }
+    },
+    "Create": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstellen"
+          }
+        }
+      }
+    },
+    "Create & Move": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstellen & verschieben"
+          }
+        }
+      }
+    },
+    "Creates a new speaker and moves this voice to them — the old name keeps its other recordings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstellt einen neuen Sprecher und verschiebt diese Stimme zu ihm — der alte Name behält seine anderen Aufnahmen."
+          }
+        }
+      }
+    },
+    "Creates a new speaker without a voice sample — they won't be recognized automatically in other recordings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstellt einen neuen Sprecher ohne Stimmprobe — er wird in anderen Aufnahmen nicht automatisch erkannt."
+          }
+        }
+      }
+    },
+    "Creating on Mac": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird auf dem Mac erstellt"
+          }
+        }
+      }
+    },
+    "Current stall": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktueller Stillstand"
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum"
+          }
+        }
+      }
+    },
+    "Debug": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debug"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen"
+          }
+        }
+      }
+    },
+    "Delete Recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme löschen"
+          }
+        }
+      }
+    },
+    "Delete key point": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernpunkt löschen"
+          }
+        }
+      }
+    },
+    "Delete this recording?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Aufnahme löschen?"
+          }
+        }
+      }
+    },
+    "Deleted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelöscht"
+          }
+        }
+      }
+    },
+    "Denied": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verweigert"
+          }
+        }
+      }
+    },
+    "Details unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Detected stalls": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erkannte Stillstände"
+          }
+        }
+      }
+    },
+    "Deutsch": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deutsch"
+          }
+        }
+      }
+    },
+    "Developer": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entwickler"
+          }
+        }
+      }
+    },
+    "Developer export": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entwicklerexport"
+          }
+        }
+      }
+    },
+    "Diagnostic pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseseiten"
+          }
+        }
+      }
+    },
+    "Diagnostic pages remain on Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseseiten verbleiben auf dem Pendant"
+          }
+        }
+      }
+    },
+    "Diagnostic records": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnosedatensätze"
+          }
+        }
+      }
+    },
+    "Diagnostics": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnose"
+          }
+        }
+      }
+    },
+    "Diagnostics unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnose nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Diarization": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprechertrennung"
+          }
+        }
+      }
+    },
+    "Disabled": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deaktiviert"
+          }
+        }
+      }
+    },
+    "Disconnections": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindungsabbrüche"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
+          }
+        }
+      }
+    },
+    "Downloading": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dauer"
+          }
+        }
+      }
+    },
+    "Each processing step can use its own engine and model — changes apply to the next run.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeder Verarbeitungsschritt kann eine eigene Engine und ein eigenes Modell verwenden – Änderungen gelten ab dem nächsten Durchlauf."
+          }
+        }
+      }
+    },
+    "Edit %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit key point": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernpunkt bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit one-liner": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kurzfassung bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassung bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit text": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit title": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel bearbeiten"
+          }
+        }
+      }
+    },
+    "Edited %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ bearbeitet"
+          }
+        }
+      }
+    },
+    "English": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Englisch"
+          }
+        }
+      }
+    },
+    "English (en-US)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Englisch (en-US)"
+          }
+        }
+      }
+    },
+    "Error": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler"
+          }
+        }
+      }
+    },
+    "Estimating…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird geschätzt…"
+          }
+        }
+      }
+    },
+    "Extracted audio frames": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extrahierte Audio-Frames"
+          }
+        }
+      }
+    },
+    "Failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Failure": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler"
+          }
+        }
+      }
+    },
+    "Fallback URL (e.g. Tailscale)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausweich-URL (z. B. Tailscale)"
+          }
+        }
+      }
+    },
+    "Fallback servers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausweichserver"
+          }
+        }
+      }
+    },
+    "Final": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Final"
+          }
+        }
+      }
+    },
+    "Final summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Endgültige Zusammenfassung"
+          }
+        }
+      }
+    },
+    "Final transcription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finale Transkription"
+          }
+        }
+      }
+    },
+    "Finalizing recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme abschließen"
+          }
+        }
+      }
+    },
+    "Finding themes and key points": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Themen und Kernaussagen herausarbeiten"
+          }
+        }
+      }
+    },
+    "Finding who spoke when": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erkennen, wer wann gesprochen hat"
+          }
+        }
+      }
+    },
+    "Finishing the copy and returning the Pendant to storage mode…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiervorgang wird abgeschlossen und das Pendant in den Speichermodus zurückversetzt …"
+          }
+        }
+      }
+    },
+    "Folder": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordner"
+          }
+        }
+      }
+    },
+    "Folders": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordner"
+          }
+        }
+      }
+    },
+    "Folders keep the library tidy — one per recording.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordner halten die Mediathek übersichtlich – einer pro Aufnahme."
+          }
+        }
+      }
+    },
+    "Format": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
+          }
+        }
+      }
+    },
+    "Forward 10 seconds": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 Sekunden vor"
+          }
+        }
+      }
+    },
+    "Found %lld assembled recordings.": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld zusammengesetzte Aufnahme gefunden."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld zusammengesetzte Aufnahmen gefunden."
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Found %lld assembled recording."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Found %lld assembled recordings."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Free %@ on Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ auf dem Pendant freigeben"
+          }
+        }
+      }
+    },
+    "Free copied space on Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher kopierter Seiten auf dem Pendant freigeben"
+          }
+        }
+      }
+    },
+    "Freed copied %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierte %@ freigegeben"
+          }
+        }
+      }
+    },
+    "Freed copied %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierte %@ freigegeben."
+          }
+        }
+      }
+    },
+    "Freeing copied space on Pendant…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher kopierter Seiten auf dem Pendant wird freigegeben …"
+          }
+        }
+      }
+    },
+    "Full transcription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vollständige Transkription"
+          }
+        }
+      }
+    },
+    "Gathering highlights": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Highlights sammeln"
+          }
+        }
+      }
+    },
+    "Generate map": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baum erstellen"
+          }
+        }
+      }
+    },
+    "Generated content": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generierte Inhalte"
+          }
+        }
+      }
+    },
+    "Generated output language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabesprache"
+          }
+        }
+      }
+    },
+    "Generated version": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generierte Version"
+          }
+        }
+      }
+    },
+    "German": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deutsch"
+          }
+        }
+      }
+    },
+    "German (de-DE)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deutsch (de-DE)"
+          }
+        }
+      }
+    },
+    "Getting ready for the processing steps": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Verarbeitung wird vorbereitet"
+          }
+        }
+      }
+    },
+    "Getting the audio ready": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio für die Verarbeitung vorbereiten"
+          }
+        }
+      }
+    },
+    "Grouping repair": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppierung reparieren"
+          }
+        }
+      }
+    },
+    "Grouping repair complete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppierung erfolgreich repariert"
+          }
+        }
+      }
+    },
+    "Grouping repair failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppierung konnte nicht repariert werden"
+          }
+        }
+      }
+    },
+    "Grouping repair is in progress. Wait for it to finish, then delete the corrected recording.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Gruppierungsreparatur läuft noch. Warte, bis sie abgeschlossen ist, und lösche die korrigierte Aufnahme danach."
+          }
+        }
+      }
+    },
+    "Grouping repair is unavailable because this import contains a recording you deleted.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Gruppierungsreparatur ist nicht verfügbar, weil dieser Import eine von dir gelöschte Aufnahme enthält."
+          }
+        }
+      }
+    },
+    "Headset / AirPods": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Headset / AirPods"
+          }
+        }
+      }
+    },
+    "Headset mics use telephone quality (8–16 kHz) — good for solo notes; switch to the iPhone microphone for conversations.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Headset-Mikrofone verwenden Telefonqualität (8–16 kHz) – gut für Solo-Notizen; für Gespräche zum iPhone-Mikrofon wechseln."
+          }
+        }
+      }
+    },
+    "Highest reconnect attempt": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Höchster Wiederverbindungsversuch"
+          }
+        }
+      }
+    },
+    "Highlight": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hervorhebung"
+          }
+        }
+      }
+    },
+    "Highlight chapter": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitel hervorheben"
+          }
+        }
+      }
+    },
+    "Highlight line": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeile hervorheben"
+          }
+        }
+      }
+    },
+    "Highlights": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hervorhebungen"
+          }
+        }
+      }
+    },
+    "Icon": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbol"
+          }
+        }
+      }
+    },
+    "Identify Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant identifizieren"
+          }
+        }
+      }
+    },
+    "Identifying speakers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher erkennen"
+          }
+        }
+      }
+    },
+    "Import": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import"
+          }
+        }
+      }
+    },
+    "Import acknowledgements": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import-Bestätigungen"
+          }
+        }
+      }
+    },
+    "Import diagnostics": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import-Diagnose"
+          }
+        }
+      }
+    },
+    "Import interrupted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import unterbrochen"
+          }
+        }
+      }
+    },
+    "Import once to identify your Pendant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einmal importieren, um dein Pendant zu identifizieren"
+          }
+        }
+      }
+    },
+    "Import paused. Your downloaded copy is safe and can be resumed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import pausiert. Deine geladene Kopie ist sicher und kann fortgesetzt werden."
+          }
+        }
+      }
+    },
+    "Import recordings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmen importieren"
+          }
+        }
+      }
+    },
+    "Import stopped": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import gestoppt"
+          }
+        }
+      }
+    },
+    "Import stopped because the non-destructive safety check failed. Nothing was deleted from the Pendant.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Import wurde gestoppt, weil die zerstörungsfreie Sicherheitsprüfung fehlgeschlagen ist. Auf dem Pendant wurde nichts gelöscht."
+          }
+        }
+      }
+    },
+    "In progress": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Bearbeitung"
+          }
+        }
+      }
+    },
+    "In this recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In dieser Aufnahme"
+          }
+        }
+      }
+    },
+    "Interrupted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterbrochen"
+          }
+        }
+      }
+    },
+    "Interrupted import": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterbrochener Import"
+          }
+        }
+      }
+    },
+    "Invalid URL": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ungültige URL"
+          }
+        }
+      }
+    },
+    "Keep": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behalten"
+          }
+        }
+      }
+    },
+    "Keep current chapters": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle Kapitel beibehalten"
+          }
+        }
+      }
+    },
+    "Keep the Pendant nearby and make sure it is charged.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halte das Pendant in der Nähe und stelle sicher, dass es geladen ist."
+          }
+        }
+      }
+    },
+    "Keep the Pendant nearby.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halte das Pendant in der Nähe."
+          }
+        }
+      }
+    },
+    "Key points (%lld)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernpunkte (%lld)"
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Key point (%lld)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Key points (%lld)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Known speakers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekannte Sprecher"
+          }
+        }
+      }
+    },
+    "LLM backend": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM-Backend"
+          }
+        }
+      }
+    },
+    "Label color": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markierungsfarbe"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprache"
+          }
+        }
+      }
+    },
+    "Last check failed %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Prüfung fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "Last checked %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt geprüft: %@"
+          }
+        }
+      }
+    },
+    "Last cleanup": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Bereinigung"
+          }
+        }
+      }
+    },
+    "Last copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Kopie"
+          }
+        }
+      }
+    },
+    "Last successful copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte erfolgreiche Kopie"
+          }
+        }
+      }
+    },
+    "Last sync": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Synchronisierung"
+          }
+        }
+      }
+    },
+    "Limitlesser": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitlesser"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "Limitlesser could not finish adding the copied recordings. Please try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitlesser konnte das Hinzufügen der kopierten Aufnahmen nicht abschließen. Bitte versuche es erneut."
+          }
+        }
+      }
+    },
+    "Limitlesser could not finish returning the Pendant to storage mode. Keep it nearby and try the import again. Nothing was deleted.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitlesser konnte das Pendant nicht vollständig in den Speichermodus zurückversetzen. Halte es in der Nähe und versuche den Import erneut. Es wurde nichts gelöscht."
+          }
+        }
+      }
+    },
+    "Limitlesser could not finish sealing the local copy. The downloaded copy was preserved; try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitlesser konnte die lokale Kopie nicht abschließen. Die geladene Kopie wurde beibehalten; versuche es erneut."
+          }
+        }
+      }
+    },
+    "Limitlesser could not finish stopping the Pendant connection. The downloaded copy was preserved; try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitlesser konnte die Pendant-Verbindung nicht vollständig beenden. Die geladene Kopie wurde beibehalten; versuche es erneut."
+          }
+        }
+      }
+    },
+    "Limitlesser could not read the saved diagnostic reports.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitlesser konnte die gespeicherten Diagnoseberichte nicht lesen."
+          }
+        }
+      }
+    },
+    "Limitlesser could not safely reopen the saved copy. Make a fresh copy; the earlier bundle will be preserved.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitlesser konnte die gespeicherte Kopie nicht sicher erneut öffnen. Erstelle eine neue Kopie; das frühere Paket bleibt erhalten."
+          }
+        }
+      }
+    },
+    "Listening…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hört zu …"
+          }
+        }
+      }
+    },
+    "Live engine": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Engine"
+          }
+        }
+      }
+    },
+    "Live transcript": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Transkript"
+          }
+        }
+      }
+    },
+    "Live transcription appears here as you speak.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Live-Transkription erscheint hier beim Sprechen."
+          }
+        }
+      }
+    },
+    "Live transcription is off — your Mac transcribes this recording after upload.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Transkription ist aus – dein Mac transkribiert diese Aufnahme nach dem Upload."
+          }
+        }
+      }
+    },
+    "Live transcription unavailable.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Transkription nicht verfügbar."
+          }
+        }
+      }
+    },
+    "Loading recordings…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmen werden geladen …"
+          }
+        }
+      }
+    },
+    "Loading…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird geladen …"
+          }
+        }
+      }
+    },
+    "Local audio for %@ is missing or empty.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokales Audio für %@ fehlt oder ist leer."
+          }
+        }
+      }
+    },
+    "Local audio for %@ is only %lld bytes after %lld bytes were uploaded.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokales Audio für %@ umfasst nur %lld Bytes, obwohl %lld Bytes hochgeladen wurden."
+          }
+        }
+      }
+    },
+    "Local network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokales Netzwerk"
+          }
+        }
+      }
+    },
+    "Longest page gap": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Längster Seitenabstand"
+          }
+        }
+      }
+    },
+    "Longest page write": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Längstes Seitenschreiben"
+          }
+        }
+      }
+    },
+    "Looking for Pendant…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant wird gesucht …"
+          }
+        }
+      }
+    },
+    "Mac accepted %lld of %lld audio bytes for %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Mac hat %lld von %lld Audio-Bytes für %@ akzeptiert."
+          }
+        }
+      }
+    },
+    "Mac returned the wrong identifier for Pendant highlight %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Mac hat für die Pendant-Hervorhebung %@ die falsche Kennung zurückgegeben."
+          }
+        }
+      }
+    },
+    "Mac server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-Server"
+          }
+        }
+      }
+    },
+    "Mac server unreachable — recordings stay on this device until it returns.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-Server nicht erreichbar – Aufnahmen bleiben auf diesem Gerät, bis er wieder erreichbar ist."
+          }
+        }
+      }
+    },
+    "Mac transcription follows mixed spoken languages. While offline, your phone uses its language.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Transkription auf dem Mac folgt gemischten gesprochenen Sprachen. Offline verwendet dein iPhone seine Sprache."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac transcription follows mixed spoken languages. While offline, your phone uses its language."
+          }
+        }
+      }
+    },
+    "Mac · batched": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac · gebündelt"
+          }
+        }
+      }
+    },
+    "Mac · streaming": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac · Streaming"
+          }
+        }
+      }
+    },
+    "Make a fresh copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Kopie erstellen"
+          }
+        }
+      }
+    },
+    "Manage Folders…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordner verwalten …"
+          }
+        }
+      }
+    },
+    "Manage speakers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher verwalten"
+          }
+        }
+      }
+    },
+    "Manage speakers…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher verwalten …"
+          }
+        }
+      }
+    },
+    "Map": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baum"
+          }
+        }
+      }
+    },
+    "Mapping conversation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gespräch ordnen"
+          }
+        }
+      }
+    },
+    "Mark highlight": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hervorhebung setzen"
+          }
+        }
+      }
+    },
+    "Markdown": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markdown"
+          }
+        }
+      }
+    },
+    "Match spoken language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochene Sprache erkennen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Match spoken language"
+          }
+        }
+      }
+    },
+    "Matching words to speakers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text den Sprechern zuordnen"
+          }
+        }
+      }
+    },
+    "Maybe %@?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vielleicht %@?"
+          }
+        }
+      }
+    },
+    "Microphone": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mikrofon"
+          }
+        }
+      }
+    },
+    "Microphone access denied — allow it in Settings → Privacy → Microphone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mikrofonzugriff verweigert – erlaube ihn unter Einstellungen → Datenschutz & Sicherheit → Mikrofon."
+          }
+        }
+      }
+    },
+    "Microphone is required to record. Speech recognition powers on-device live transcription. Local network access is requested automatically when connecting to your Mac.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Aufnehmen ist das Mikrofon erforderlich. Die Spracherkennung ermöglicht die Live-Transkription auf dem Gerät. Beim Verbinden mit deinem Mac wird automatisch Zugriff auf das lokale Netzwerk angefragt."
+          }
+        }
+      }
+    },
+    "Minimize": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimieren"
+          }
+        }
+      }
+    },
+    "Missing local audio reference for %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokaler Audioverweis für %@ fehlt."
+          }
+        }
+      }
+    },
+    "Missing local recording %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokale Aufnahme %@ fehlt."
+          }
+        }
+      }
+    },
+    "Mixed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemischt"
+          }
+        }
+      }
+    },
+    "Mode": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modus"
+          }
+        }
+      }
+    },
+    "Mostly fragments at a low word rate — probably silence and stray syllables, or a mix nobody can name. Hides this voice; its snippets stay in the transcript and can still be assigned from there.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwiegend Fragmente bei niedriger Wortrate — wahrscheinlich Stille und einzelne Silben oder eine Mischung, die niemand zuordnen kann. Blendet diese Stimme aus; ihre Ausschnitte bleiben im Transkript und können dort weiterhin zugeordnet werden."
+          }
+        }
+      }
+    },
+    "Move and Scale": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bewegen und skalieren"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "Name a detected voice in any recording to start the registry.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benenne eine erkannte Stimme in einer beliebigen Aufnahme, um sie in die Sprecherliste aufzunehmen."
+          }
+        }
+      }
+    },
+    "Name speaker…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher benennen …"
+          }
+        }
+      }
+    },
+    "Needs confirmation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestätigung erforderlich"
+          }
+        }
+      }
+    },
+    "Network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerk"
+          }
+        }
+      }
+    },
+    "New Folder": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Ordner"
+          }
+        }
+      }
+    },
+    "New Folder…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Ordner …"
+          }
+        }
+      }
+    },
+    "New copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Kopie"
+          }
+        }
+      }
+    },
+    "New recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Aufnahme"
+          }
+        }
+      }
+    },
+    "New speaker": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Sprecher"
+          }
+        }
+      }
+    },
+    "New speaker…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Sprecher …"
+          }
+        }
+      }
+    },
+    "No Folder": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Ordner"
+          }
+        }
+      }
+    },
+    "No Pendant imports": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Pendant-Importe"
+          }
+        }
+      }
+    },
+    "No audio was captured — recording not uploaded.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es wurde kein Audio aufgenommen – die Aufnahme wurde nicht hochgeladen."
+          }
+        }
+      }
+    },
+    "No estimate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Schätzung"
+          }
+        }
+      }
+    },
+    "No folders yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Ordner"
+          }
+        }
+      }
+    },
+    "No import diagnostics": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Import-Diagnose"
+          }
+        }
+      }
+    },
+    "No map yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch kein Baum"
+          }
+        }
+      }
+    },
+    "No pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Seiten"
+          }
+        }
+      }
+    },
+    "No recording selected": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Aufnahme ausgewählt"
+          }
+        }
+      }
+    },
+    "No recordings found.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Aufnahmen gefunden."
+          }
+        }
+      }
+    },
+    "No recordings need uploading.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Aufnahmen müssen hochgeladen werden."
+          }
+        }
+      }
+    },
+    "No recordings with this speaker": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Aufnahmen mit diesem Sprecher"
+          }
+        }
+      }
+    },
+    "No recordings yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Aufnahmen"
+          }
+        }
+      }
+    },
+    "No speakers detected": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Sprecher erkannt"
+          }
+        }
+      }
+    },
+    "No speakers yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Sprecher"
+          }
+        }
+      }
+    },
+    "No summary available": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Zusammenfassung verfügbar"
+          }
+        }
+      }
+    },
+    "Noise?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Störgeräusch?"
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine"
+          }
+        }
+      }
+    },
+    "Not a speaker": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Sprecherstimme"
+          }
+        }
+      }
+    },
+    "Not a speaker?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Sprecherstimme?"
+          }
+        }
+      }
+    },
+    "Not checked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht geprüft"
+          }
+        }
+      }
+    },
+    "Not reachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht erreichbar"
+          }
+        }
+      }
+    },
+    "Not recorded": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht aufgenommen"
+          }
+        }
+      }
+    },
+    "Not requested": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht angefordert"
+          }
+        }
+      }
+    },
+    "Not run yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch nicht ausgeführt"
+          }
+        }
+      }
+    },
+    "Not them": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht diese Person"
+          }
+        }
+      }
+    },
+    "Not yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch nicht"
+          }
+        }
+      }
+    },
+    "Notification data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benachrichtigungsdaten"
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benachrichtigungen"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Offline": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline"
+          }
+        }
+      }
+    },
+    "Older page samples omitted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ältere Seitenmessungen ausgelassen"
+          }
+        }
+      }
+    },
+    "On this iPhone": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf diesem iPhone"
+          }
+        }
+      }
+    },
+    "On-device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf dem Gerät"
+          }
+        }
+      }
+    },
+    "One-liner": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kurzfassung"
+          }
+        }
+      }
+    },
+    "Online": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Online"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Open in transcript": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Transkript öffnen"
+          }
+        }
+      }
+    },
+    "Open system settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systemeinstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Open the app to check progress": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortschritt in der App prüfen"
+          }
+        }
+      }
+    },
+    "Outcome unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnis nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Output language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabesprache"
+          }
+        }
+      }
+    },
+    "Overview & highlights": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überblick & Highlights"
+          }
+        }
+      }
+    },
+    "Page %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seite %lld"
+          }
+        }
+      }
+    },
+    "Page count unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenzahl nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Page range": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenbereich"
+          }
+        }
+      }
+    },
+    "Page timing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten-Timing"
+          }
+        }
+      }
+    },
+    "Pages %lld–%lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten %lld–%lld"
+          }
+        }
+      }
+    },
+    "Pages persisted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gespeicherte Seiten"
+          }
+        }
+      }
+    },
+    "Pages unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Pause": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        }
+      }
+    },
+    "Pause recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme pausieren"
+          }
+        }
+      }
+    },
+    "Paused": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausiert"
+          }
+        }
+      }
+    },
+    "Peak BLE throughput": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximaler BLE-Durchsatz"
+          }
+        }
+      }
+    },
+    "Pendant Recording Import": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant Aufnahmen importieren"
+          }
+        }
+      }
+    },
+    "Pendant cleanup": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Bereinigung"
+          }
+        }
+      }
+    },
+    "Pendant cleanup needs confirmation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Bereinigung muss bestätigt werden"
+          }
+        }
+      }
+    },
+    "Pendant highlight %@ has an incomplete move journal.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Pendant-Hervorhebung %@ hat ein unvollständiges Verschiebungsjournal."
+          }
+        }
+      }
+    },
+    "Pendant highlight %@ has no queued sync work.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für die Pendant-Hervorhebung %@ ist kein Synchronisierungsauftrag vorgemerkt."
+          }
+        }
+      }
+    },
+    "Pendant highlight has an unknown sync state: %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Pendant-Hervorhebung hat einen unbekannten Synchronisierungsstatus: %@."
+          }
+        }
+      }
+    },
+    "Pendant import history": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Importverlauf"
+          }
+        }
+      }
+    },
+    "Pendant import needs durable local storage. Restart Limitlesser after the local database is available.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Pendant-Import benötigt einen dauerhaften lokalen Speicher. Starte Limitlesser neu, sobald die lokale Datenbank verfügbar ist."
+          }
+        }
+      }
+    },
+    "Pendant import progress": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Importfortschritt"
+          }
+        }
+      }
+    },
+    "Pendant import unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Import nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Pendant storage": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Speicher"
+          }
+        }
+      }
+    },
+    "Pending": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausstehend"
+          }
+        }
+      }
+    },
+    "Permissions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berechtigungen"
+          }
+        }
+      }
+    },
+    "Pick a conversation or start a new recording.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Gespräch aus oder starte eine neue Aufnahme."
+          }
+        }
+      }
+    },
+    "Pipeline models": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pipeline-Modelle"
+          }
+        }
+      }
+    },
+    "Play": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiedergabe"
+          }
+        }
+      }
+    },
+    "Play from here": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ab hier abspielen"
+          }
+        }
+      }
+    },
+    "Playback speed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiedergabegeschwindigkeit"
+          }
+        }
+      }
+    },
+    "Preliminary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorläufig"
+          }
+        }
+      }
+    },
+    "Preliminary map": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorläufiger Baum"
+          }
+        }
+      }
+    },
+    "Preliminary summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorläufige Zusammenfassung"
+          }
+        }
+      }
+    },
+    "Prepare audio": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio vorbereiten"
+          }
+        }
+      }
+    },
+    "Preparing corrected recordings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korrigierte Aufnahmen werden vorbereitet"
+          }
+        }
+      }
+    },
+    "Preparing recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme vorbereiten"
+          }
+        }
+      }
+    },
+    "Preview": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorschau"
+          }
+        }
+      }
+    },
+    "Processing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitung"
+          }
+        }
+      }
+    },
+    "Processing blocked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitung blockiert"
+          }
+        }
+      }
+    },
+    "Processing complete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitung abgeschlossen"
+          }
+        }
+      }
+    },
+    "Processing failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitung fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Processing on Mac": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitung auf dem Mac"
+          }
+        }
+      }
+    },
+    "Processing on Mac · %lld/%lld steps": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitung auf dem Mac · %lld/%lld Schritte"
+          }
+        }
+      }
+    },
+    "Processing steps will appear after the upload finishes.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verarbeitungsschritte erscheinen, sobald der Upload abgeschlossen ist."
+          }
+        }
+      }
+    },
+    "Progress": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortschritt"
+          }
+        }
+      }
+    },
+    "Queued Pendant highlight work has no valid marker identifier.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der vorgemerkte Synchronisierungsauftrag für die Pendant-Hervorhebung hat keine gültige Markierungskennung."
+          }
+        }
+      }
+    },
+    "Queued for processing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereit zur Verarbeitung"
+          }
+        }
+      }
+    },
+    "RSSI range": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RSSI-Bereich"
+          }
+        }
+      }
+    },
+    "Radial": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Radial"
+          }
+        }
+      }
+    },
+    "Raw": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rohdaten"
+          }
+        }
+      }
+    },
+    "Raw page data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rohe Seitendaten"
+          }
+        }
+      }
+    },
+    "Reachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreichbar"
+          }
+        }
+      }
+    },
+    "Ready to copy stored recordings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gespeicherte Aufnahmen können kopiert werden."
+          }
+        }
+      }
+    },
+    "Ready to free %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ kann freigegeben werden."
+          }
+        }
+      }
+    },
+    "Ready to free copied pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierte Seiten können freigegeben werden"
+          }
+        }
+      }
+    },
+    "Ready to record": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmebereit"
+          }
+        }
+      }
+    },
+    "Real microphone": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reales Mikrofon"
+          }
+        }
+      }
+    },
+    "Reassign speaker": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher neu zuweisen"
+          }
+        }
+      }
+    },
+    "Reassign speaker…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher neu zuweisen …"
+          }
+        }
+      }
+    },
+    "Recent transport events": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Übertragungsereignisse"
+          }
+        }
+      }
+    },
+    "Recent write latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Schreiblatenz"
+          }
+        }
+      }
+    },
+    "Reconnect the Pendant to confirm copied space was freed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbinde das Pendant erneut, um zu bestätigen, dass der Speicher freigegeben wurde."
+          }
+        }
+      }
+    },
+    "Record": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnehmen"
+          }
+        }
+      }
+    },
+    "Record only": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur Aufnahme"
+          }
+        }
+      }
+    },
+    "Recorded at": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufgenommen am"
+          }
+        }
+      }
+    },
+    "Recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme"
+          }
+        }
+      }
+    },
+    "Recording %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme %lld"
+          }
+        }
+      }
+    },
+    "Recording audio only": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur Audio wird aufgenommen"
+          }
+        }
+      }
+    },
+    "Recording could not start.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme konnte nicht gestartet werden."
+          }
+        }
+      }
+    },
+    "Recording failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Recording language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmesprache"
+          }
+        }
+      }
+    },
+    "Recording paused": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme pausiert"
+          }
+        }
+      }
+    },
+    "Recording ready": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme bereit"
+          }
+        }
+      }
+    },
+    "Recording settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmeeinstellungen"
+          }
+        }
+      }
+    },
+    "Recording unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Recordings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmen"
+          }
+        }
+      }
+    },
+    "Recordings appear here once this voice is detected in them.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmen erscheinen hier, sobald diese Stimme darin erkannt wurde."
+          }
+        }
+      }
+    },
+    "Recordings on your Mac appear once it's back on the network.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmen auf deinem Mac erscheinen, sobald er wieder im Netzwerk erreichbar ist."
+          }
+        }
+      }
+    },
+    "Recording…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme läuft …"
+          }
+        }
+      }
+    },
+    "Referenced by": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referenziert von"
+          }
+        }
+      }
+    },
+    "References": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verweist auf"
+          }
+        }
+      }
+    },
+    "Refining the live transcript": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Live-Transkript überarbeiten"
+          }
+        }
+      }
+    },
+    "Regenerate Content": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inhalte neu generieren"
+          }
+        }
+      }
+    },
+    "Regenerate chapters": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitel neu erstellen"
+          }
+        }
+      }
+    },
+    "Regenerating…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird neu generiert …"
+          }
+        }
+      }
+    },
+    "Related": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwandte Ergebnisse"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernen"
+          }
+        }
+      }
+    },
+    "Remove highlight": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hervorhebung entfernen"
+          }
+        }
+      }
+    },
+    "Remove highlights": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hervorhebungen entfernen"
+          }
+        }
+      }
+    },
+    "Remove photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto entfernen"
+          }
+        }
+      }
+    },
+    "Removing split recordings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufgeteilte Aufnahmen werden entfernt"
+          }
+        }
+      }
+    },
+    "Rename recurring speakers and pick the label color used across all recordings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benenne wiederkehrende Sprecher um und wähle die Markierungsfarbe für alle Aufnahmen."
+          }
+        }
+      }
+    },
+    "Rename “%@”": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„%@“ umbenennen"
+          }
+        }
+      }
+    },
+    "Repair grouping": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppierung reparieren"
+          }
+        }
+      }
+    },
+    "Repair grouping (%lld → %lld)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppierung reparieren (%lld → %lld)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Repair grouping (%1$lld → %2$lld)"
+          }
+        }
+      }
+    },
+    "Repair grouping?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppierung reparieren?"
+          }
+        }
+      }
+    },
+    "Reports contain timing and progress only. They do not include audio.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berichte enthalten nur Zeit- und Fortschrittsdaten, kein Audio."
+          }
+        }
+      }
+    },
+    "Reset speaker": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher zurücksetzen"
+          }
+        }
+      }
+    },
+    "Reset to generated": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf generierte Version zurücksetzen"
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiederherstellen"
+          }
+        }
+      }
+    },
+    "Restore deleted key points": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelöschte Kernpunkte wiederherstellen"
+          }
+        }
+      }
+    },
+    "Restore voice": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stimme wiederherstellen"
+          }
+        }
+      }
+    },
+    "Restoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiederherstellen"
+          }
+        }
+      }
+    },
+    "Result": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnis"
+          }
+        }
+      }
+    },
+    "Resume": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortsetzen"
+          }
+        }
+      }
+    },
+    "Resume Pendant import": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Import fortsetzen"
+          }
+        }
+      }
+    },
+    "Resume copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopie fortsetzen"
+          }
+        }
+      }
+    },
+    "Resume recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme fortsetzen"
+          }
+        }
+      }
+    },
+    "Retry": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
+          }
+        }
+      }
+    },
+    "Retry failed uploads": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlgeschlagene Uploads wiederholen"
+          }
+        }
+      }
+    },
+    "Revisited by": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wieder aufgegriffen von"
+          }
+        }
+      }
+    },
+    "Revisits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kehrt zurück zu"
+          }
+        }
+      }
+    },
+    "Running": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sichern"
+          }
+        }
+      }
+    },
+    "Saved %@ across %@ for inspection.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für die Prüfung wurden %@ auf %@ gespeichert."
+          }
+        }
+      }
+    },
+    "Sealing local copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokale Kopie wird versiegelt"
+          }
+        }
+      }
+    },
+    "Searching…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche läuft …"
+          }
+        }
+      }
+    },
+    "Server URL": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server-URL"
+          }
+        }
+      }
+    },
+    "Server error %lld: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serverfehler %lld: %@"
+          }
+        }
+      }
+    },
+    "Server rejected this device's account key — update the Mac server to a build with accounts.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Server hat den Kontoschlüssel dieses Geräts abgelehnt – aktualisiere den Mac-Server auf eine Version mit Konten."
+          }
+        }
+      }
+    },
+    "Server unreachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server nicht erreichbar"
+          }
+        }
+      }
+    },
+    "Server unreachable — recording locally with on-device transcription.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server nicht erreichbar – die Aufnahme wird lokal mit Transkription auf dem Gerät erstellt."
+          }
+        }
+      }
+    },
+    "Server unreachable: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server nicht erreichbar: %@"
+          }
+        }
+      }
+    },
+    "Session": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme"
+          }
+        }
+      }
+    },
+    "Set Folder": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordner festlegen"
+          }
+        }
+      }
+    },
+    "Set Folder…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordner festlegen …"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        }
+      }
+    },
+    "Share": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teilen"
+          }
+        }
+      }
+    },
+    "Share Recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme teilen"
+          }
+        }
+      }
+    },
+    "Share button evidence": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastenbelege teilen"
+          }
+        }
+      }
+    },
+    "Share diagnostic capture": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseaufzeichnung teilen"
+          }
+        }
+      }
+    },
+    "Share diagnostics report": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnosebericht teilen"
+          }
+        }
+      }
+    },
+    "Share…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teilen …"
+          }
+        }
+      }
+    },
+    "Shown to the server admin. Your library follows your iCloud Keychain to your other devices — no account, no cloud.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird dem Serveradministrator angezeigt. Deine Mediathek folgt deinem iCloud-Schlüsselbund auf deine anderen Geräte – ohne Konto, ohne Cloud."
+          }
+        }
+      }
+    },
+    "Silence": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stille"
+          }
+        }
+      }
+    },
+    "Silence / not a speaker": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stille / keine Sprecherin, kein Sprecher"
+          }
+        }
+      }
+    },
+    "Silence, fragments, or a mix nobody can name. Hides this voice; its snippets stay in the transcript and can still be assigned from there.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stille, Fragmente oder eine Mischung, die niemand zuordnen kann. Blendet diese Stimme aus; ihre Ausschnitte bleiben im Transkript und können dort weiterhin zugeordnet werden."
+          }
+        }
+      }
+    },
+    "Simulate offline": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline-Modus simulieren"
+          }
+        }
+      }
+    },
+    "Simulated: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simuliert: %@"
+          }
+        }
+      }
+    },
+    "Speaker": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher"
+          }
+        }
+      }
+    },
+    "Speaker detection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprechererkennung"
+          }
+        }
+      }
+    },
+    "Speaker name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprechername"
+          }
+        }
+      }
+    },
+    "Speakers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher"
+          }
+        }
+      }
+    },
+    "Speakers: filter and manage": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprecher: filtern und verwalten"
+          }
+        }
+      }
+    },
+    "Speech recognition": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spracherkennung"
+          }
+        }
+      }
+    },
+    "Spine": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verlauf"
+          }
+        }
+      }
+    },
+    "Stage": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schritt"
+          }
+        }
+      }
+    },
+    "Stages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phasen"
+          }
+        }
+      }
+    },
+    "Start recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme starten"
+          }
+        }
+      }
+    },
+    "Started": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestartet"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopp"
+          }
+        }
+      }
+    },
+    "Stop recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme stoppen"
+          }
+        }
+      }
+    },
+    "Stopping Pendant connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant-Verbindung wird beendet"
+          }
+        }
+      }
+    },
+    "Streams to your Mac for near-instant text.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streamt auf deinen Mac und liefert Text nahezu in Echtzeit."
+          }
+        }
+      }
+    },
+    "Structure detection failed — chronological order": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strukturerkennung fehlgeschlagen — chronologische Reihenfolge"
+          }
+        }
+      }
+    },
+    "Structure into chapters": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Kapitel gliedern"
+          }
+        }
+      }
+    },
+    "Submitting": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übermitteln"
+          }
+        }
+      }
+    },
+    "Suggest a title": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel vorschlagen"
+          }
+        }
+      }
+    },
+    "Summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassung"
+          }
+        }
+      }
+    },
+    "Summary & key points": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassung & Kernpunkte"
+          }
+        }
+      }
+    },
+    "Summary model": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassungsmodell"
+          }
+        }
+      }
+    },
+    "Switches between hours and minutes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wechselt zwischen Stunden und Minuten"
+          }
+        }
+      }
+    },
+    "Sync": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisierung"
+          }
+        }
+      }
+    },
+    "System Default": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systemstandard"
+          }
+        }
+      }
+    },
+    "System Default follows your iPhone language. English and Deutsch apply immediately.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systemstandard folgt der iPhone-Sprache. English und Deutsch werden sofort angewendet."
+          }
+        }
+      }
+    },
+    "Tap a sample to hear this speaker.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf ein Beispiel, um diesen Sprecher anzuhören."
+          }
+        }
+      }
+    },
+    "Tap a sample to hear this speaker. Long-press one that is someone else to assign just that snippet.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf eine Probe, um diese Person zu hören. Halte eine Probe gedrückt, die jemand anderes ist, um nur diesen Ausschnitt zuzuordnen."
+          }
+        }
+      }
+    },
+    "Tap record to capture your first conversation.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf Aufnehmen, um dein erstes Gespräch aufzuzeichnen."
+          }
+        }
+      }
+    },
+    "Technical details": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technische Details"
+          }
+        }
+      }
+    },
+    "Test connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindung testen"
+          }
+        }
+      }
+    },
+    "Text": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        }
+      }
+    },
+    "Text output language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text-Ausgabe-Sprache"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text output language"
+          }
+        }
+      }
+    },
+    "The Pendant check failed (%@) and its connection could not be closed (%@).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Pendant-Prüfung ist fehlgeschlagen (%@) und die Verbindung konnte nicht geschlossen werden (%@)."
+          }
+        }
+      }
+    },
+    "The Pendant connection does not support response-required writes.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Pendant-Verbindung unterstützt keine Schreibvorgänge mit Bestätigung."
+          }
+        }
+      }
+    },
+    "The Pendant connection failed: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Pendant-Verbindung ist fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "The Pendant connection was lost. Bring it close to this iPhone and try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Verbindung zum Pendant wurde unterbrochen. Bringe es nahe an dieses iPhone und versuche es erneut."
+          }
+        }
+      }
+    },
+    "The Pendant copy stopped before it could be verified. Try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Pendant-Kopiervorgang wurde gestoppt, bevor er geprüft werden konnte. Versuche es erneut."
+          }
+        }
+      }
+    },
+    "The Pendant import receipt is missing.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Pendant-Importquittung fehlt."
+          }
+        }
+      }
+    },
+    "The Pendant reported an unsafe storage range, so nothing was imported.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Pendant hat einen unsicheren Speicherbereich gemeldet. Daher wurde nichts importiert."
+          }
+        }
+      }
+    },
+    "The Pendant sent recording data that Limitlesser could not safely read. The copy was preserved for recovery.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Pendant hat Aufnahmedaten gesendet, die Limitlesser nicht sicher lesen konnte. Die Kopie wurde zur Wiederherstellung beibehalten."
+          }
+        }
+      }
+    },
+    "The Pendant storage capacity changed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Speicherkapazität des Pendants hat sich geändert."
+          }
+        }
+      }
+    },
+    "The Pendant storage session regressed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Speichersitzung des Pendants ist zurückgesprungen."
+          }
+        }
+      }
+    },
+    "The Pendant transport failed: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Pendant-Übertragung ist fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "The audio file changed while it was being uploaded.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Audiodatei hat sich während des Hochladens geändert."
+          }
+        }
+      }
+    },
+    "The cleanup command is missing verified authorization.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dem Bereinigungsbefehl fehlt die verifizierte Autorisierung."
+          }
+        }
+      }
+    },
+    "The connected Pendant does not expose the expected recording service.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das verbundene Pendant stellt den erwarteten Aufnahmedienst nicht bereit."
+          }
+        }
+      }
+    },
+    "The conversation is stored on this iPhone and processed on your Mac.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Gespräch wird auf diesem iPhone gespeichert und auf deinem Mac verarbeitet."
+          }
+        }
+      }
+    },
+    "The conversation tree is generated from the chapters.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Gesprächs-Baum wird aus den Kapiteln erzeugt."
+          }
+        }
+      }
+    },
+    "The conversation was too short to summarize.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Gespräch war zu kurz für eine Zusammenfassung."
+          }
+        }
+      }
+    },
+    "The copied recordings remain safe on this iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die kopierten Aufnahmen bleiben sicher auf diesem iPhone."
+          }
+        }
+      }
+    },
+    "The developer zip always contains the complete artifact bundle.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Entwickler-ZIP-Datei enthält immer das vollständige Artefaktpaket."
+          }
+        }
+      }
+    },
+    "The device did not return a valid Pendant status response.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Gerät hat keine gültige Pendant-Statusantwort zurückgegeben."
+          }
+        }
+      }
+    },
+    "The diagnostic capture remains safe on this iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Diagnoseaufzeichnung bleibt sicher auf diesem iPhone."
+          }
+        }
+      }
+    },
+    "The downloaded copy did not pass verification. It was preserved, but no audio was imported.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die geladene Kopie hat die Prüfung nicht bestanden. Sie wurde beibehalten, aber es wurde kein Audio importiert."
+          }
+        }
+      }
+    },
+    "The earlier downloaded copy is preserved; this starts a separate copy from the Pendant.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die zuvor geladene Kopie bleibt erhalten; hiermit wird eine separate Kopie vom Pendant gestartet."
+          }
+        }
+      }
+    },
+    "The fresh Pendant range does not contain the exact verified cleanup target.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der aktuelle Pendant-Speicherbereich enthält das verifizierte Bereinigungsziel nicht mehr."
+          }
+        }
+      }
+    },
+    "The fresh storage status did not confirm that the verified pages were freed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der aktuelle Speicherstatus hat nicht bestätigt, dass die verifizierten Seiten freigegeben wurden."
+          }
+        }
+      }
+    },
+    "The imported audio is no longer fully accepted by the backend.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das importierte Audio wird vom Backend nicht mehr vollständig akzeptiert."
+          }
+        }
+      }
+    },
+    "The local audio reference is outside the app-owned recordings directory.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der lokale Audioverweis liegt außerhalb des App-eigenen Aufnahmeordners."
+          }
+        }
+      }
+    },
+    "The name follows this voice into every other recording it appears in.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Name wird für diese Stimme in jeder weiteren Aufnahme übernommen."
+          }
+        }
+      }
+    },
+    "The newest stored page regressed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die neueste gespeicherte Seite ist zurückgesprungen."
+          }
+        }
+      }
+    },
+    "The oldest stored page regressed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die älteste gespeicherte Seite ist zurückgesprungen."
+          }
+        }
+      }
+    },
+    "The photo stays on this device — it is never uploaded.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Foto bleibt auf diesem Gerät – es wird nie hochgeladen."
+          }
+        }
+      }
+    },
+    "The pipeline server on your Mac. Discovered automatically via Bonjour, or enter the address manually.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Pipeline-Server auf deinem Mac. Er wird automatisch über Bonjour gefunden; alternativ kannst du die Adresse manuell eingeben."
+          }
+        }
+      }
+    },
+    "The recording and any local audio are removed from this iPhone. If it was uploaded, it is also removed from your Mac.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Aufnahme und alle lokalen Audiodaten werden von diesem iPhone entfernt. Falls sie hochgeladen wurde, wird sie auch von deinem Mac entfernt."
+          }
+        }
+      }
+    },
+    "The recording cannot continue until this error is resolved.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Aufnahme kann erst fortgesetzt werden, wenn dieser Fehler behoben ist."
+          }
+        }
+      }
+    },
+    "The recording details couldn't be fetched from the server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Aufnahmedetails konnten nicht vom Server abgerufen werden."
+          }
+        }
+      }
+    },
+    "The recording is ready, but its details could not be loaded.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Aufnahme ist bereit, ihre Details konnten jedoch nicht geladen werden."
+          }
+        }
+      }
+    },
+    "The recording’s current processing state could not be loaded.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der aktuelle Verarbeitungsstatus der Aufnahme konnte nicht geladen werden."
+          }
+        }
+      }
+    },
+    "The retained Pendant capture does not match its existing import receipt.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die aufbewahrte Pendant-Kopie passt nicht zu ihrer vorhandenen Importquittung."
+          }
+        }
+      }
+    },
+    "The retained Pendant capture is outside Application Support.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die aufbewahrte Pendant-Kopie liegt außerhalb von Application Support."
+          }
+        }
+      }
+    },
+    "The saved Pendant copy belongs to a different capture or device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die gespeicherte Pendant-Kopie gehört zu einer anderen Aufzeichnung oder einem anderen Gerät."
+          }
+        }
+      }
+    },
+    "The saved Pendant copy did not finish cleanly.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die gespeicherte Pendant-Kopie wurde nicht sauber abgeschlossen."
+          }
+        }
+      }
+    },
+    "The saved Pendant copy does not match the pages reported by the device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die gespeicherte Pendant-Kopie passt nicht zu den vom Gerät gemeldeten Seiten."
+          }
+        }
+      }
+    },
+    "The saved Pendant copy is incomplete. Try the import again to resume it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die gespeicherte Pendant-Kopie ist unvollständig. Versuche den Import erneut, um ihn fortzusetzen."
+          }
+        }
+      }
+    },
+    "The saved Pendant copy is missing its storage status.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der gespeicherten Pendant-Kopie fehlt ihr Speicherstatus."
+          }
+        }
+      }
+    },
+    "The saved Pendant copy was interrupted. Try the import again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die gespeicherte Pendant-Kopie wurde unterbrochen. Versuche den Import erneut."
+          }
+        }
+      }
+    },
+    "The shared capture can contain raw Pendant data and audio.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die geteilte Diagnoseaufzeichnung kann rohe Pendant-Daten und Audio enthalten."
+          }
+        }
+      }
+    },
+    "The shared report contains verified, bounded button-envelope evidence only.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der geteilte Bericht enthält nur verifizierte, begrenzte Tastenumschlag-Belege."
+          }
+        }
+      }
+    },
+    "The verified capture does not match its import receipt.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die verifizierte Kopie passt nicht zu ihrer Importquittung."
+          }
+        }
+      }
+    },
+    "The verified cleanup range is empty.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der verifizierte Bereinigungsbereich ist leer."
+          }
+        }
+      }
+    },
+    "This JSON report contains no audio data.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser JSON-Bericht enthält keine Audiodaten."
+          }
+        }
+      }
+    },
+    "This clears the history list. It does not delete recordings, retained diagnostics, or cleanup safety data.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dadurch wird der Verlauf geleert. Aufnahmen, gespeicherte Diagnosedaten und Sicherheitsdaten der Bereinigung werden nicht gelöscht."
+          }
+        }
+      }
+    },
+    "This device doesn’t support alternate app icons.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Gerät unterstützt keine alternativen App-Symbole."
+          }
+        }
+      }
+    },
+    "This is…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das ist …"
+          }
+        }
+      }
+    },
+    "This voice is noise": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Stimme ist Störgeräusch"
+          }
+        }
+      }
+    },
+    "Timed out waiting for the exact Pendant to become command-ready.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitüberschreitung beim Warten darauf, dass genau dieser Pendant befehlsbereit wird."
+          }
+        }
+      }
+    },
+    "Timed out waiting for the verified Pendant.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitüberschreitung beim Warten auf den verifizierten Pendant."
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel"
+          }
+        }
+      }
+    },
+    "Titles and summaries of all chapters covering this recording are generated again from the corrected transcript. Your correction is kept either way.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel und Zusammenfassungen aller Kapitel dieser Aufnahme werden aus dem korrigierten Transkript neu erstellt. Deine Korrektur bleibt in jedem Fall erhalten."
+          }
+        }
+      }
+    },
+    "Titles, transcripts, chapters": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel, Transkripte, Kapitel"
+          }
+        }
+      }
+    },
+    "Topics": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Themen"
+          }
+        }
+      }
+    },
+    "Total duration": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamtdauer"
+          }
+        }
+      }
+    },
+    "Transcribing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transkribieren"
+          }
+        }
+      }
+    },
+    "Transcript": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transkript"
+          }
+        }
+      }
+    },
+    "Transfer": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übertragung"
+          }
+        }
+      }
+    },
+    "Tried in order when the primary server is unreachable — for example your Mac's Tailscale address while you're away from home. The app switches back automatically once the primary is available again. A bare address works: http:// and port 8420 are filled in for you.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werden der Reihe nach versucht, wenn der primäre Server nicht erreichbar ist – etwa über die Tailscale-Adresse deines Macs, wenn du unterwegs bist. Sobald der primäre Server wieder verfügbar ist, wechselt die App automatisch zurück. Eine reine Adresse genügt: http:// und Port 8420 werden automatisch ergänzt."
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
+          }
+        }
+      }
+    },
+    "Try cleanup again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereinigung erneut versuchen"
+          }
+        }
+      }
+    },
+    "Turn off Automatic cleanup in Settings > Pendant storage before exporting button evidence.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deaktiviere Automatische Bereinigung in Einstellungen > Pendant-Speicher, bevor du Tastenbelege exportierst."
+          }
+        }
+      }
+    },
+    "Turning speech into text": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprache in Text umwandeln"
+          }
+        }
+      }
+    },
+    "Unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Unknown queued upload stage %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannte Upload-Stufe %@ in der Warteschlange."
+          }
+        }
+      }
+    },
+    "Up next: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als Nächstes: %@"
+          }
+        }
+      }
+    },
+    "Upload all": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle hochladen"
+          }
+        }
+      }
+    },
+    "Upload failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Upload failed — Retry": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload fehlgeschlagen – erneut versuchen"
+          }
+        }
+      }
+    },
+    "Upload offset %lld is outside the %llu-byte file.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload-Versatz %lld liegt außerhalb der %llu-Byte-Datei."
+          }
+        }
+      }
+    },
+    "Upload to Mac": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf den Mac hochladen"
+          }
+        }
+      }
+    },
+    "Uploading": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird hochgeladen"
+          }
+        }
+      }
+    },
+    "Uploading %@ / %@ · %lld%%": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload %@ / %@ · %lld%%"
+          }
+        }
+      }
+    },
+    "Used for new generated titles, summaries, topics, chapters, and highlights. Transcription language is unchanged.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird für neu generierte Titel, Zusammenfassungen, Themen, Kapitel und Highlights verwendet. Die Transkriptionssprache bleibt unverändert."
+          }
+        }
+      }
+    },
+    "Used for this person's name everywhere — transcripts, recordings, search.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird überall als Name dieser Person verwendet – in Transkripten, Aufnahmen und der Suche."
+          }
+        }
+      }
+    },
+    "Verifying": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überprüfen"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        }
+      }
+    },
+    "View": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeigen"
+          }
+        }
+      }
+    },
+    "View recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme ansehen"
+          }
+        }
+      }
+    },
+    "Voice samples": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stimmproben"
+          }
+        }
+      }
+    },
+    "Waiting for Mac": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf den Mac"
+          }
+        }
+      }
+    },
+    "Waiting for an update": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warte auf Aktualisierung"
+          }
+        }
+      }
+    },
+    "Waiting for cleanup confirmation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf Bestätigung der Bereinigung"
+          }
+        }
+      }
+    },
+    "Waiting for confirmation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf Bestätigung"
+          }
+        }
+      }
+    },
+    "Waiting for corrected uploads": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf korrigierte Uploads"
+          }
+        }
+      }
+    },
+    "Waiting for processing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warte auf Verarbeitung"
+          }
+        }
+      }
+    },
+    "Waiting for processing details from your Mac.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf Verarbeitungsdetails von deinem Mac."
+          }
+        }
+      }
+    },
+    "Waiting to confirm Pendant cleanup": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf Bestätigung der Pendant-Bereinigung"
+          }
+        }
+      }
+    },
+    "Waiting to upload": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf Upload"
+          }
+        }
+      }
+    },
+    "Waiting to upload before processing can begin.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf Upload, bevor die Verarbeitung beginnen kann."
+          }
+        }
+      }
+    },
+    "Waiting — tap Upload when your Mac is back": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wartet – zum Hochladen tippen, sobald dein Mac wieder erreichbar ist"
+          }
+        }
+      }
+    },
+    "When enabled, Limitlesser immediately frees diagnostic-only page ranges and frees recording page ranges after every recording in that range has finished uploading to your Mac. Turning it off leaves future copied pages on the Pendant.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn aktiviert, gibt Limitlesser reine Diagnoseseitenbereiche sofort frei. Seitenbereiche mit Aufnahmen werden freigegeben, sobald alle darin enthaltenen Aufnahmen vollständig auf deinen Mac hochgeladen wurden. Wenn du diese Option deaktivierst, bleiben künftig kopierte Seiten auf dem Pendant."
+          }
+        }
+      }
+    },
+    "Working": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funktioniert"
+          }
+        }
+      }
+    },
+    "Working on your recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Aufnahme wird verarbeitet"
+          }
+        }
+      }
+    },
+    "Write": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreiben"
+          }
+        }
+      }
+    },
+    "Write failures": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreibfehler"
+          }
+        }
+      }
+    },
+    "Writes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreibvorgänge"
+          }
+        }
+      }
+    },
+    "Writing summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassen"
+          }
+        }
+      }
+    },
+    "You can close this recording and resume it later from the library.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst diese Aufnahme schließen und später in der Mediathek fortsetzen."
+          }
+        }
+      }
+    },
+    "Your Mac transcribes clean 15 s batches.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Mac transkribiert saubere 15-Sekunden-Blöcke."
+          }
+        }
+      }
+    },
+    "Your name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Name"
+          }
+        }
+      }
+    },
+    "Your recording is waiting for its turn": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Aufnahme wartet, bis sie an der Reihe ist"
+          }
+        }
+      }
+    },
+    "ZIP": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZIP"
+          }
+        }
+      }
+    },
+    "branch": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzweigung"
+          }
+        }
+      }
+    },
+    "iPhone microphone": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-Mikrofon"
+          }
+        }
+      }
+    },
+    "loopback": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rückkehr"
+          }
+        }
+      }
+    },
+    "page %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seite %lld"
+          }
+        }
+      }
+    },
+    "pages %lld–%lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten %lld–%lld"
+          }
+        }
+      }
+    },
+    "reference": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verweis"
+          }
+        }
+      }
+    },
+    "~%lld min": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~%lld Min."
+          }
+        }
+      }
+    },
+    "~%lld s": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~%lld Sek."
+          }
+        }
+      }
+    },
+    "·": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "·"
+          }
+        }
+      }
+    },
+    "· %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %@"
+          }
+        }
+      }
+    },
+    "· recognized": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· erkannt"
+          }
+        }
+      }
+    },
+    "· recognized (%lld %%)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· erkannt (%lld %%)"
+          }
+        }
+      }
+    },
+    "· tap to name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· zum Benennen tippen"
+          }
+        }
+      }
+    },
+    "≈ %@ total": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@ insgesamt"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

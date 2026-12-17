@@ -1,0 +1,28 @@
+{
+  "live": [
+    "on_device",
+    "mac_stream",
+    "mac_batch"
+  ],
+  "asr": [
+    "parakeet_mlx",
+    "mlx_whisper"
+  ],
+  "diarization": [
+    "senko",
+    "pyannote"
+  ],
+  "asr_models": [
+    "mlx-community/parakeet-tdt-0.6b-v3",
+    "mlx-community/whisper-large-v3-turbo"
+  ],
+  "llm": {
+    "ok": true,
+    "backend": "ollama",
+    "available_models": [
+      "qwen3:30b-a3b-instruct-2507-q4_K_M"
+    ],
+    "missing_models": [],
+    "error": null
+  }
+}

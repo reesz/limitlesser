@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="card">
+  <h2>Engine health</h2>
+  <table>
+    <tr><th>LLM backend</th><td>{{ llm.backend }} — {% if llm.ok %}<span class="pill done">ok</span>{% else %}<span class="pill failed">{{ llm.error or "missing: " ~ llm.missing_models|join(", ") }}</span>{% endif %}</td></tr>
+    <tr><th>Available LLMs</th><td class="muted">{{ llm.available_models|join(", ") or "—" }}</td></tr>
+    <tr><th>Data dir</th><td class="muted">{{ data_dir }}</td></tr>
+  </table>
+</div>
+
+<div class="card" hx-get="/debug/partial/jobs" hx-trigger="every 2s" hx-swap="innerHTML">
+  {% include "_jobs.html" %}
+</div>
+
+<div class="card" hx-get="/debug/partial/recordings" hx-trigger="every 5s" hx-swap="innerHTML">
+  {% include "_recordings.html" %}
+</div>
+{% endblock %}

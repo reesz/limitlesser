@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Compare {{ stage }}{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>Compare: {{ stage }} <span class="muted">{{ rec_id }}</span></h1>
+  {% if not variants %}<p class="muted">No artifacts for this stage yet.</p>{% endif %}
+</div>
+<div class="cols">
+  {% for v in variants %}
+  <div class="card">
+    <h2>{{ v.name }}</h2>
+    <p class="ts">{{ v.provenance }}</p>
+    <div style="max-height:65vh; overflow-y:auto; white-space:pre-wrap; font-size:13px">{{ v.text }}</div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

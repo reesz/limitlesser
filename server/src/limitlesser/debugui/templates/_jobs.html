@@ -1,0 +1,24 @@
+<h2>Job queue</h2>
+<table>
+  <tr><th>id</th><th>recording</th><th>stage</th><th>state</th><th>attempts</th><th>detail</th><th></th></tr>
+  {% for j in jobs %}
+  <tr>
+    <td>{{ j.id }}</td>
+    <td><a href="/debug/recordings/{{ j.recording_id }}">{{ j.recording_id }}</a></td>
+    <td>{{ j.stage }}</td>
+    <td><span class="pill {{ j.state }}">{{ j.state }}</span>{% if j.eta %} <span class="ts">~{{ j.eta }}</span>{% endif %}</td>
+    <td>{{ j.attempts }}</td>
+    <td class="muted">{{ j.blocked_reason or j.error or "" }}</td>
+    <td>
+      {% if j.state in ("failed", "blocked") %}
+      <button hx-post="/debug/jobs/{{ j.id }}/retry" hx-target="closest .card" hx-swap="innerHTML">retry</button>
+      {% endif %}
+      {% if j.state in ("pending", "blocked") %}
+      <button hx-post="/debug/jobs/{{ j.id }}/cancel" hx-target="closest .card" hx-swap="innerHTML">cancel</button>
+      {% endif %}
+    </td>
+  </tr>
+  {% else %}
+  <tr><td colspan="7" class="muted">no jobs yet</td></tr>
+  {% endfor %}
+</table>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Limitlesser{% endblock %} · Limitlesser Debug</title>
+  <script src="/debug/static/htmx.min.js"></script>
+  <style>
+    :root { --fg:#1d1d1f; --muted:#6e6e73; --bg:#f5f5f7; --card:#fff; --line:#e5e5ea;
+            --ok:#34c759; --warn:#ff9f0a; --err:#ff3b30; --accent:#0071e3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif;
+           color:var(--fg); background:var(--bg); }
+    header { background:var(--card); border-bottom:1px solid var(--line); padding:10px 24px;
+             display:flex; gap:18px; align-items:baseline; }
+    header a { color:var(--muted); text-decoration:none; font-weight:500; }
+    header a.active, header a:hover { color:var(--fg); }
+    header .brand { font-weight:700; color:var(--fg); }
+    main { max-width:1200px; margin:24px auto; padding:0 24px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px;
+            padding:16px 20px; margin-bottom:20px; }
+    h1 { font-size:20px; margin:0 0 12px; } h2 { font-size:15px; margin:0 0 10px; }
+    table { border-collapse:collapse; width:100%; font-size:13px; }
+    th, td { text-align:left; padding:6px 10px; border-bottom:1px solid var(--line);
+             vertical-align:top; }
+    th { color:var(--muted); font-weight:500; }
+    .pill { display:inline-block; padding:1px 8px; border-radius:99px; font-size:12px;
+            background:var(--line); }
+    .pill.done { background:#e4f8e9; color:#1d7a2e; } .pill.running { background:#e3f0fd; color:#0b57d0; }
+    .pill.failed { background:#fde5e3; color:#b3251c; } .pill.blocked { background:#fff2df; color:#a15c00; }
+    .pill.pending { background:var(--line); color:var(--muted); }
+    button, .btn { font:inherit; font-size:12px; padding:3px 10px; border-radius:7px;
+             border:1px solid var(--line); background:var(--card); cursor:pointer; }
+    button:hover { border-color:var(--accent); color:var(--accent); }
+    a { color:var(--accent); }
+    pre { background:#1d1d1f; color:#e8e8ed; padding:14px; border-radius:10px;
+          overflow-x:auto; font-size:12px; }
+    textarea { width:100%; font:12px/1.5 ui-monospace, monospace; min-height:340px;
+               border:1px solid var(--line); border-radius:10px; padding:12px; }
+    .muted { color:var(--muted); } .err { color:var(--err); }
+    .cols { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:16px; overflow-x:auto; }
+    .ts { color:var(--muted); font-size:11px; font-variant-numeric:tabular-nums; }
+    .speaker { font-weight:600; }
+  </style>
+</head>
+<body>
+<header>
+  <span class="brand">Limitlesser</span>
+  <a href="/debug">Dashboard</a>
+  <a href="/debug/users">Users</a>
+  <a href="/debug/config">Config</a>
+  <a href="/debug/logs">Logs</a>
+</header>
+<main>{% block content %}{% endblock %}</main>
+</body>
+</html>

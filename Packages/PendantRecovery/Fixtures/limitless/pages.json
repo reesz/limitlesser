@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "source": "Synthetic Limitless-compatible protobuf pages plus one captured status notification",
+  "audioPage": {
+    "index": 42,
+    "session": 3,
+    "sequence": 17,
+    "timestampMilliseconds": 1750000000123,
+    "frameCount": 8,
+    "frameBytes": 40,
+    "tocHex": "b8"
+  },
+  "outOfOrderPage": {
+    "index": 91,
+    "notificationCount": 3,
+    "frameCount": 24
+  },
+  "validOpusTocsHex": ["b8", "78", "f8", "b0", "70", "f0"],
+  "validFrameLengthRange": [10, 200],
+  "capturedStorageNotificationHex": "080f10001801221708552a1308552a0f086410c413180320c0a9072890b00a",
+  "expectedStorageState": {
+    "oldestFlashPage": 100,
+    "newestFlashPage": 2500,
+    "currentStorageSession": 3,
+    "freeCapturePages": 120000,
+    "totalCapturePages": 170000
+  }
+}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}tree — {{ rec_id }}{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>Tree <span class="muted" style="font-weight:400">{{ rec_id }}</span></h1>
+  <p class="muted">{{ tree.kind }}{% if tree.degraded %} · degraded (chronological fallback){% endif %}
+    · {{ tree.nodes|length }} nodes · {{ tree.edges|length }} edges</p>
+  <div style="overflow-x:auto">
+  <svg width="1100" height="{{ height }}" style="background:#fff">
+    {% for e in tree.edges %}
+      {% set a = pos[e.src] %}{% set b = pos[e.dst] %}
+      {% if a and b %}
+      <line x1="{{ a[0] }}" y1="{{ a[1] }}" x2="{{ b[0] }}" y2="{{ b[1] }}"
+        stroke="{% if e.kind == 'loopback' %}#f59e0b{% elif e.kind == 'reference' %}#8b5cf6{% else %}#64748b{% endif %}"
+        stroke-width="1.5"
+        {% if e.kind != 'branch' %}stroke-dasharray="6 4"{% endif %}/>
+      {% if e.label %}<text x="{{ (a[0] + b[0]) // 2 }}" y="{{ (a[1] + b[1]) // 2 }}"
+        font-size="10" fill="#92400e">{{ e.label }}</text>{% endif %}
+      {% endif %}
+    {% endfor %}
+    {% for nid, p in pos.items() %}
+      {% set n = nodes[nid] %}
+      <circle cx="{{ p[0] }}" cy="{{ p[1] }}" r="5"
+        fill="{% if n.kind == 'root' %}#334155{% elif n.kind == 'subchapter' %}#a5b4fc{% else %}#6366f1{% endif %}"/>
+      <text x="{{ p[0] + 10 }}" y="{{ p[1] + 4 }}" font-size="12">{{ nid }} · {{ n.title }}
+        {% if n.spans %}({{ '%.0f'|format(n.spans[0][0]) }}s{% if n.spans|length > 1 %}, ×{{ n.spans|length }}{% endif %}){% endif %}</text>
+    {% endfor %}
+  </svg>
+  </div>
+</div>
+{% endblock %}

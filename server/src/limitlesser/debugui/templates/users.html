@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Users{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>Users</h1>
+  <table>
+    <tr>
+      <th>ID</th><th>Display name</th><th>Admin</th><th>Created</th><th>Last seen</th><th>Recordings</th>
+    </tr>
+    {% for u in users %}
+    <tr>
+      <td>{{ u.id }}</td>
+      <td>{{ u.display_name or "—" }}</td>
+      <td>{% if u.is_admin %}<span class="pill done">admin</span>{% else %}<span class="muted">—</span>{% endif %}</td>
+      <td class="ts">{{ u.created_at }}</td>
+      <td class="ts">{{ u.last_seen_at }}</td>
+      <td>{{ u.recordings }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="card">
+  <h2>Reassign data</h2>
+  <p class="muted">Moves recordings, folders, and speakers from one user id to another.</p>
+  <form method="post" action="/debug/users/reassign">
+    <input type="number" name="from_user_id" placeholder="from user id" required>
+    <input type="number" name="to_user_id" placeholder="to user id" required>
+    <button type="submit">Reassign</button>
+  </form>
+</div>
+{% endblock %}

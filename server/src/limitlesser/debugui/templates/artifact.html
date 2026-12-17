@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}{{ rel }}{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>{{ rel }} <a class="btn" href="?raw=1">raw</a></h1>
+  {% if segments %}
+  <table>
+    <tr><th>t</th><th>id</th>{% if has_speaker %}<th>speaker</th>{% endif %}<th>text</th></tr>
+    {% for s in segments %}
+    <tr>
+      <td class="ts">{{ "%.1f–%.1f"|format(s.t0, s.t1) }}</td>
+      <td class="ts">{{ s.id }}</td>
+      {% if has_speaker %}<td class="speaker">{{ s.speaker }}</td>{% endif %}
+      <td>{{ s.text }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% elif topics %}
+  {% for t in topics %}
+  <h2>{{ t.title }} <span class="muted">({{ "%.0f–%.0f s"|format(t.t0, t.t1) }})</span></h2>
+  <p class="muted">{{ t.one_liner }}</p>
+  <table>
+    {% for c in t.chapters %}
+    <tr><td class="ts">{{ "%.0f–%.0f"|format(c.t0, c.t1) }}</td><td><strong>{{ c.title }}</strong><br>{{ c.summary }}<br><span class="ts">{{ c.block_ids|join(", ") }}</span></td></tr>
+    {% endfor %}
+  </table>
+  {% endfor %}
+  {% else %}
+  <pre>{{ pretty }}</pre>
+  {% endif %}
+</div>
+{% endblock %}

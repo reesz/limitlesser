@@ -1,0 +1,2 @@
+app_identifier "org.example.limitlesser"
+team_id ENV["DEVELOPMENT_TEAM"] if ENV["DEVELOPMENT_TEAM"]

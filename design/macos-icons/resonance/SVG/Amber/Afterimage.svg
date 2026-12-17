@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>Afterimage</title>
+  <defs>
+    <linearGradient id="tone0" x1="0.146" y1="0.146" x2="0.854" y2="0.854"><stop offset="0" stop-color="#ffe061"/><stop offset="0.18" stop-color="#ff9900"/><stop offset="0.46" stop-color="#ff5700"/><stop offset="0.86" stop-color="#ef1407"/><stop offset="1" stop-color="#ff1f05"/></linearGradient>
+    <path id="shape0" fill-rule="evenodd" clip-rule="evenodd" d="M109.408 34.531C116.056 33.451 112.854 20.058 128 19.001C143.146 20.058 139.944 33.451 146.592 34.531C153.147 36.078 155.314 22.479 169.712 27.298C183.301 34.071 175.217 45.219 180.946 48.761C186.41 52.698 193.616 40.964 205.074 50.926C215.036 62.384 203.302 69.59 207.239 75.054C210.781 80.783 221.929 72.699 228.702 86.288C233.521 100.686 219.922 102.853 221.469 109.408C222.549 116.056 235.942 112.854 236.999 128C235.942 143.146 222.549 139.944 221.469 146.592C219.922 153.147 233.521 155.314 228.702 169.712C221.929 183.301 210.781 175.217 207.239 180.946C203.302 186.41 215.036 193.616 205.074 205.074C193.616 215.036 186.41 203.302 180.946 207.239C175.217 210.781 183.301 221.929 169.712 228.702C155.314 233.521 153.147 219.922 146.592 221.469C139.944 222.549 143.146 235.942 128 236.999C112.854 235.942 116.056 222.549 109.408 221.469C102.853 219.922 100.686 233.521 86.288 228.702C72.699 221.929 80.783 210.781 75.054 207.239C69.59 203.302 62.384 215.036 50.926 205.074C40.964 193.616 52.698 186.41 48.761 180.946C45.219 175.217 34.071 183.301 27.298 169.712C22.479 155.314 36.078 153.147 34.531 146.592C33.451 139.944 20.058 143.146 19.001 128C20.058 112.854 33.451 116.056 34.531 109.408C36.078 102.853 22.479 100.686 27.298 86.288C34.071 72.699 45.219 80.783 48.761 75.054C52.698 69.59 40.964 62.384 50.926 50.926C62.384 40.964 69.59 52.698 75.054 48.761C80.783 45.219 72.699 34.071 86.288 27.298C100.686 22.479 102.853 36.078 109.408 34.531Z M96 60C122 60 136 81 137 102C137 112 153 120 153 125Q153 128 146 131Q144 132 147 139L143 143L146 147Q142 150 143 156C145 174 114 157 93 183C90 158 54 150 54 110C54 79 74 60 96 60Z M119 56C151 59 161 88 161 100C161 111 179 119 179 125Q179 129 171 132Q170 134 172 139L169 143L171 147Q168 150 169 156C170 173 148 172 119 191C136 168 160 171 159 155Q158 151 161 147L158 143L161 139Q157 132 161 129C170 123 147 115 148 102C148 84 139 66 119 56Z M148 56C178 67 183 83 185 102C186 112 203 119 203 125Q203 129 195 132Q194 134 196 139L193 143L195 147Q192 150 193 156C194 174 172 175 147 190C160 171 184 170 183 155Q182 151 185 147L182 143L185 139Q181 132 185 129C194 123 171 115 172 102C172 84 164 68 148 56Z"/>
+    <clipPath id="window0"><use xlink:href="#shape0" clip-rule="evenodd"/></clipPath>
+    <radialGradient id="shine" cx="30%" cy="17%" r="62%"><stop stop-color="#fffadf" stop-opacity=".42"/><stop offset=".37" stop-color="#ffdb4a" stop-opacity=".14"/><stop offset="1" stop-color="#ff9200" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="25%" x2="58%" y1="0%" y2="100%"><stop stop-color="#fffbd6"/><stop offset=".35" stop-color="#ffbe36" stop-opacity=".45"/><stop offset=".65" stop-color="#ff6500" stop-opacity=".45"/><stop offset="1" stop-color="#ffb512"/></linearGradient>
+    <linearGradient id="scallop"><stop stop-color="#8a0e00" stop-opacity=".36"/><stop offset=".35" stop-color="#fff4b0" stop-opacity=".29"/><stop offset="1" stop-color="#c31504" stop-opacity=".03"/></linearGradient>
+  </defs>
+  <g id="Fold1" clip-path="url(#window0)">
+    <use xlink:href="#shape0" fill="url(#tone0)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(0 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(22.5 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(45 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(67.5 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(90 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(112.5 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(135 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(157.5 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(180 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(202.5 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(225 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(247.5 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(270 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(292.5 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(315 128 128)" fill="url(#scallop)"/>
+    <path d="M109.408 34.531 C116 33 113 20 128 19 C143 20 140 33 146.592 34.531 Q135 90 128 128Z" transform="rotate(337.5 128 128)" fill="url(#scallop)"/>
+    <use xlink:href="#shape0" stroke="#9e1902" fill="none" stroke-opacity="0.16" stroke-linejoin="round" stroke-width="5"/>
+    <use xlink:href="#shape0" fill="url(#shine)"/>
+    <use xlink:href="#shape0" stroke="url(#rim)" stroke-linejoin="round" stroke-width="2.35" fill="none"/>
+    </g>
+</svg>

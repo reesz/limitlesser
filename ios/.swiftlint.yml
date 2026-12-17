@@ -1,0 +1,21 @@
+included:
+  - Limitlesser
+  - LimitlesserTests
+  - LimitlesserUITests
+disabled_rules:
+  - line_length            # swiftformat enforces 110 via maxwidth
+  - trailing_comma         # swiftformat's style adds them; formatter wins
+  - optional_data_string_conversion  # String(decoding:as:) is fine for server UTF-8
+  - todo
+  - identifier_name        # allow short names like t0/t1 (wire format)
+  - type_body_length
+  - file_length
+  - function_body_length
+  - cyclomatic_complexity
+opt_in_rules:
+  - empty_count
+  - closure_spacing
+trailing_whitespace:
+  ignores_empty_lines: true
+nesting:
+  type_level: 3

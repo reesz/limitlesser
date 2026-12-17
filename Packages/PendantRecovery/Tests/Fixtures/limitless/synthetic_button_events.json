@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "source": {
+    "captureID": "00000000-0000-0000-0000-000000000001",
+    "completionState": "clean",
+    "manifestSHA256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "pagesSHA256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "pageRange": "100...107",
+    "opusFrameCount": 100,
+    "derivationCommand": "Synthetic protocol test cases"
+  },
+  "records": [
+    {
+      "role": "long",
+      "pageIndex": 100,
+      "storageSession": 5,
+      "wrapperOrdinal": 1,
+      "frameOffset": 0,
+      "envelopeHex": "080210011802201d3080d095ffbc3140a006",
+      "envelopeDigest": "2c84c4e713d1addbff0158d54a27113d8eac61e06f34a7a13bc947eaacb5c5ef"
+    },
+    {
+      "role": "short",
+      "pageIndex": 101,
+      "storageSession": 5,
+      "wrapperOrdinal": 7,
+      "frameOffset": 6,
+      "envelopeHex": "080110011803201d30909e96ffbc31388407",
+      "envelopeDigest": "5557c996fa28598659c8297d1cf6e707b510c9644e034af12ff90f296caece79"
+    },
+    {
+      "role": "short",
+      "pageIndex": 102,
+      "storageSession": 5,
+      "wrapperOrdinal": 5,
+      "frameOffset": 4,
+      "envelopeHex": "080110011804201d30a0ec96ffbc31388407",
+      "envelopeDigest": "c16a34be0753fe5e2f4931013feec25e859849222e230e18727da52e963fc435"
+    },
+    {
+      "role": "control",
+      "pageIndex": 103,
+      "storageSession": 5,
+      "wrapperOrdinal": 1,
+      "frameOffset": 0,
+      "wrapperHex": "080142110a0f0d0000000015000000001d00000000"
+    },
+    {
+      "role": "long",
+      "pageIndex": 104,
+      "storageSession": 5,
+      "wrapperOrdinal": 1,
+      "frameOffset": 0,
+      "envelopeHex": "080210011804201e30c08898ffbc3140a006",
+      "envelopeDigest": "4369c5d4811a4d87562fe20b399c4d0c2cde952b502dd4058b8890f0132b202d"
+    },
+    {
+      "role": "long",
+      "pageIndex": 105,
+      "storageSession": 5,
+      "wrapperOrdinal": 1,
+      "frameOffset": 0,
+      "envelopeHex": "080210011804201f30d0d698ffbc3140a006",
+      "envelopeDigest": "4f1a45b46c14326a280ad8c77d9089fc225a2ec0ea40632c4264ec0a66112525"
+    },
+    {
+      "role": "short",
+      "pageIndex": 106,
+      "storageSession": 5,
+      "wrapperOrdinal": 3,
+      "frameOffset": 2,
+      "envelopeHex": "080110011805201f30e0a499ffbc31388407",
+      "envelopeDigest": "4c2529f814344b75cb7e1eebcbd8a24bf03378ebff231c9e20940f0d427dd4d7"
+    },
+    {
+      "role": "long",
+      "pageIndex": 107,
+      "storageSession": 5,
+      "wrapperOrdinal": 1,
+      "frameOffset": 0,
+      "envelopeHex": "080210011805202030f0f299ffbc3140a006",
+      "envelopeDigest": "4c1e6389c82829aba517d9399aff4485c11436683293d20c3bcb942e98ba3685"
+    }
+  ]
+}

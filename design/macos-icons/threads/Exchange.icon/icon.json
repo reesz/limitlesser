@@ -1,0 +1,43 @@
+{
+  "fill": {
+    "solid": "extended-srgb:0.00392,0.00392,0.07450,1.00000"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "name": "Exchange",
+          "image-name-specializations": [
+            {
+              "value": "Artwork.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Night.png"
+            }
+          ],
+          "position": {
+            "scale": 1.003,
+            "translation-in-points": [
+              9,
+              16
+            ]
+          }
+        },
+        {
+          "name": "Midnight",
+          "image-name": "Midnight.svg",
+          "glass": false
+        }
+      ],
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": false
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "Artwork.png",
+          "name": "Artwork",
+          "position": {
+            "scale": 0.85,
+            "translation-in-points": [
+              0,
+              1
+            ]
+          },
+          "glass": false
+        }
+      ],
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.43
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  },
+  "fill-specializations": [
+    {
+      "value": {
+        "automatic-gradient": "extended-srgb:0.61176,0.78824,0.98039,1.00000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "automatic-gradient": "extended-srgb:0.03529,0.11765,0.27059,1.00000"
+      }
+    }
+  ]
+}

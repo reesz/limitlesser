@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="-30 -30 316 316" fill="none">
+<defs><linearGradient id="fire" gradientUnits="userSpaceOnUse" x1="44" y1="42" x2="198" y2="185"><stop offset="0" stop-color="#FFA735"/><stop offset="0.27" stop-color="#FF6902"/><stop offset="0.54" stop-color="#FF3813"/><stop offset="0.8" stop-color="#F51913"/><stop offset="1" stop-color="#C80729"/></linearGradient></defs>
+
+<path fill="url(#fire)" fill-rule="evenodd" d="M66 76V68A62 62 0 0 1 190 68V106A62 62 0 0 1 128 168A8 8 0 0 1 128 152A46 46 0 0 0 174 106V68A46 46 0 0 0 82 68V76A8 8 0 0 1 66 76Z M66 103C66 151 109 151 109 106V68A19 19 0 0 1 147 68V106A19 19 0 0 1 128 125A8 8 0 0 0 128 141A35 35 0 0 0 163 106V68A35 35 0 0 0 93 68V106C93 129.5 82 129.5 82 103A8 8 0 0 0 66 103Z M120 68A8 8 0 0 1 136 68V106A8 8 0 0 1 120 106Z"/>
+<path fill="url(#fire)" fill-rule="evenodd" d="M39 106A8 8 0 0 1 55 106A73 73 0 0 0 201 106A8 8 0 0 1 217 106A89 89 0 0 1 136 194.64V223H167A8 8 0 0 1 167 239H89A8 8 0 0 1 89 223H120V194.64A89 89 0 0 1 39 106Z"/>
+
+</svg>
